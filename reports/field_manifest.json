@@ -1,0 +1,3525 @@
+{
+  "repository": "HuangChenhao/ROS_LiDAR_SLAM",
+  "release_tag": "v2.2.0-research",
+  "observed_at": "2026-11-18T16:27:33.273159+01:00",
+  "session_directories": 82,
+  "source_files": 678,
+  "source_bytes": 1193589178,
+  "withheld": [
+    "20260915_220126_rtabmap_rgbd_gear1/rtabmap.db"
+  ],
+  "changes": "Repacked by date with neutral tar headers. Device serial numbers in the listed logs replaced by [redacted]. No changes to bag data or SQLite sidecars.",
+  "redacted_logs": [
+    "20260715_135930/nodes.log",
+    "20260715_140416/nodes.log",
+    "20260715_143659/nodes.log",
+    "20260715_150649/nodes.log",
+    "20260715_151107/nodes.log",
+    "20260715_151610/nodes.log",
+    "20260715_151712/nodes.log",
+    "20260715_152009/nodes.log",
+    "20260715_152553/nodes.log",
+    "20260715_152603/nodes.log",
+    "20260717_131345/nodes.log",
+    "20260717_132531/nodes.log",
+    "20260717_133038/nodes.log",
+    "20260717_133322/nodes.log",
+    "20260717_133555/nodes.log",
+    "20260719_162248/nodes.log",
+    "20260719_182605/nodes.log",
+    "20260719_183007/nodes.log",
+    "20260719_183130/nodes.log",
+    "20260719_183829/nodes.log",
+    "20260720_111314/nodes.log",
+    "20260720_113200/nodes.log",
+    "20260720_113835/nodes.log",
+    "20260720_123519_slam_toolbox/nodes.log",
+    "20260720_123651_rtabmap/nodes.log",
+    "20260720_123826_gmapping/nodes.log",
+    "20260720_123926_cartographer/nodes.log",
+    "20260720_131652_gmapping/nodes.log",
+    "20260720_131814_slam_toolbox/nodes.log",
+    "20260720_131846_cartographer/nodes.log",
+    "20260720_141148_gmapping/nodes.log",
+    "20260720_141919_gmapping/nodes.log",
+    "20260720_141931_slam_toolbox/nodes.log",
+    "20260720_142050_slam_toolbox/nodes.log",
+    "20260720_142440_rtabmap/nodes.log",
+    "20260720_142600_gmapping/nodes.log",
+    "20260720_142821_cartographer/nodes.log",
+    "20260720_143443_cartographer/nodes.log",
+    "20260722_002022_rtabmap/nodes.log",
+    "20260722_002239_cartographer/nodes.log",
+    "20260722_003226_slam_toolbox/nodes.log",
+    "20260722_003335_rtabmap/nodes.log",
+    "20260722_003828_cartographer/nodes.log",
+    "20260722_004356_gmapping/nodes.log",
+    "20260723_223553_slam_toolbox_gear1/nodes.log",
+    "20260723_230404_gmapping_gear1/nodes.log",
+    "20260723_230953_rtabmap_gear1/nodes.log",
+    "20260723_231330_cartographer_gear2/nodes.log",
+    "20260723_231526_slam_toolbox_gear1/nodes.log",
+    "20260724_121023_gmapping_gear1/nodes.log",
+    "20260724_121038_cartographer_gear1/nodes.log",
+    "20260724_121422_slam_toolbox_gear1/nodes.log",
+    "20260724_121501_rtabmap_gear1/nodes.log",
+    "20260724_121526_gmapping_gear1/nodes.log",
+    "20260724_121815_gmapping_gear1/nodes.log",
+    "20260724_121821_slam_toolbox_gear1/nodes.log",
+    "20260724_122153_slam_toolbox_gear1/nodes.log",
+    "20260724_122225_rtabmap_gear1/nodes.log",
+    "20260724_122539_cartographer_gear2/nodes.log",
+    "20260724_122613_cartographer_gear1/nodes.log",
+    "20260724_122632_cartographer_gear2/nodes.log",
+    "20260724_122933_gmapping_gear2/nodes.log",
+    "20260724_122940_gmapping_gear1/nodes.log",
+    "20260724_122957_gmapping_gear1/nodes.log",
+    "20260724_123109_gmapping_gear2/nodes.log",
+    "20260724_123243_gmapping_gear1/nodes.log",
+    "20260724_123255_gmapping_gear1/nodes.log",
+    "20260724_123310_gmapping_gear1/nodes.log",
+    "20260724_123829_gmapping_gear1/nodes.log",
+    "20260724_123856_gmapping_gear1/nodes.log",
+    "20260724_123916_cartographer_gear1/nodes.log",
+    "20260724_123958_cartographer_gear1/nodes.log",
+    "20260724_124033_cartographer_gear2/nodes.log",
+    "20260724_124113_cartographer_gear1/nodes.log",
+    "20260915_220012_rtabmap_rgbd_gear1/nodes.log",
+    "20260915_220126_rtabmap_rgbd_gear1/nodes.log"
+  ],
+  "archives": [
+    {
+      "dataset": "field_20260715-20",
+      "source_path": "field_archives/field_20260715-20.tar.gz",
+      "asset_name": "field_20260715-20.tar.gz",
+      "bytes": 65609405,
+      "sha256": "13d8537308d35f50a0e1585f344e72651361555fbfe911098d27eaeee18cf0b3",
+      "download_url": "https://github.com/HuangChenhao/ROS_LiDAR_SLAM/releases/download/v2.2.0-research/field_20260715-20.tar.gz",
+      "extract_to": "field_sessions",
+      "member_files": 338,
+      "members": [
+        {
+          "path": "20260715_135930/map.pgm",
+          "bytes": 147471,
+          "sha256": "03ee06e372f57acc1593206591f1bdde4203c6d538034787e7330371b6e7591a"
+        },
+        {
+          "path": "20260715_135930/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260715_135930/metadata.txt",
+          "bytes": 91,
+          "sha256": "a7bab608593748726abf9030cff7de829e0653eef8417e546080aa14094580f0"
+        },
+        {
+          "path": "20260715_135930/nodes.log",
+          "bytes": 6824,
+          "sha256": "428abe4214d8db3745504772d9332ba401031e01195fb0fa70bf73af9ace7ffc"
+        },
+        {
+          "path": "20260715_140416/map.pgm",
+          "bytes": 583695,
+          "sha256": "cceda35bed7549e0357aaa22a5fb536f1eab0b0814ed92141cfea45e3791bc00"
+        },
+        {
+          "path": "20260715_140416/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260715_140416/metadata.txt",
+          "bytes": 91,
+          "sha256": "8a88047cf2c33648f81e3e02094ef072390cce33a5503230fa8a13e8e36b1eea"
+        },
+        {
+          "path": "20260715_140416/nodes.log",
+          "bytes": 120919,
+          "sha256": "ded1c429b1cd00fcf144afc5f7a172249ecd1ce8fd373428579888d25d8ceac2"
+        },
+        {
+          "path": "20260715_143659/bag/bag_0.db3",
+          "bytes": 10735616,
+          "sha256": "cfdcdf13d766d970a175fa8928b0bb1727353deeaea4ea10276653d12e586128"
+        },
+        {
+          "path": "20260715_143659/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260715_143659/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_143659/bag/metadata.yaml",
+          "bytes": 3616,
+          "sha256": "0838abad5f4a0688f96f5a37f3e751b89adf992f84446496cafc138de3c80e80"
+        },
+        {
+          "path": "20260715_143659/map.pgm",
+          "bytes": 369679,
+          "sha256": "4c275821f09d12b2a61ffb159fb9f8b56b76aa1cc8ac726e41e27c5bfb05318d"
+        },
+        {
+          "path": "20260715_143659/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260715_143659/metadata.txt",
+          "bytes": 91,
+          "sha256": "7cc8e5d151c0da155afc219b7805164ee669db3b2be8ee0215adcab640a63321"
+        },
+        {
+          "path": "20260715_143659/nodes.log",
+          "bytes": 140907,
+          "sha256": "137d23e97f61cc22aa25e4ba87261b2cc2546560912ec81d9bde29ae9710e012"
+        },
+        {
+          "path": "20260715_143659/trajectory.csv",
+          "bytes": 2404,
+          "sha256": "5921736eeee9b7ac5f4904ba26a421154990c42802af205093f8fa99bd150db5"
+        },
+        {
+          "path": "20260715_150610/bag/bag_0.db3",
+          "bytes": 450560,
+          "sha256": "92fedcff3fec28b2912ed733b3298a16af5fe22a82c936225cfb0f3b0d93683e"
+        },
+        {
+          "path": "20260715_150610/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260715_150610/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_150610/bag/metadata.yaml",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_150610/map.pgm",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_150610/map.yaml",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_150610/metadata.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_150610/nodes.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_150610/trajectory.csv",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_150622/metadata.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_150622/nodes.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_150649/bag/bag_0.db3",
+          "bytes": 24444928,
+          "sha256": "422d88ba2af6bb1d9b1bbebfec6180258c03df9a21dd52fb34fd1da91f4b28cd"
+        },
+        {
+          "path": "20260715_150649/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260715_150649/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_150649/bag/metadata.yaml",
+          "bytes": 3313,
+          "sha256": "bf52c1d4b4453bf64ecfb6022147edbe847d923db494743581d9c23f32bfcefa"
+        },
+        {
+          "path": "20260715_150649/map.pgm",
+          "bytes": 369679,
+          "sha256": "a213647cbd06dc8ca0fca6a552e4b62c50ad2219cb0c03ac3046471f0636defc"
+        },
+        {
+          "path": "20260715_150649/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260715_150649/metadata.txt",
+          "bytes": 106,
+          "sha256": "f02d30893094f703cabb782f242bde85dd6930811a4cde2ceb4413246a24021f"
+        },
+        {
+          "path": "20260715_150649/nodes.log",
+          "bytes": 37120,
+          "sha256": "0348ada44ed6bdc41bf03fe8548e112098c782d5c314673e7beb36bac0edaf72"
+        },
+        {
+          "path": "20260715_150649/trajectory.csv",
+          "bytes": 1132,
+          "sha256": "c2289e927a8b5a2e648854313d2e25b3754810af51548710de599213a8981d32"
+        },
+        {
+          "path": "20260715_151107/bag/bag_0.db3",
+          "bytes": 26894336,
+          "sha256": "34556961aa9b8a34946959bb30eaf139c5f4d555a9272c52a3f5b5096ee84744"
+        },
+        {
+          "path": "20260715_151107/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260715_151107/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_151107/bag/metadata.yaml",
+          "bytes": 3924,
+          "sha256": "c7a0dc2d5256f9860fdfe7a37cb4e3d55510fb0527e9029466d33a5675ab54a4"
+        },
+        {
+          "path": "20260715_151107/map.pgm",
+          "bytes": 276682,
+          "sha256": "89df73f91c984f4cefcd849da9e8e7a7694c96fe32be9b746d095f5fbc40ba6f"
+        },
+        {
+          "path": "20260715_151107/map.yaml",
+          "bytes": 154,
+          "sha256": "23ed447aff860cc7333cf69c949fe207a6f9c264af65942c0d30db0bf7c4ba8c"
+        },
+        {
+          "path": "20260715_151107/metadata.txt",
+          "bytes": 110,
+          "sha256": "69131ee7bfe1e3a937f3058f18744f9096af61c48ba4c135ea9f99b8559bd2f5"
+        },
+        {
+          "path": "20260715_151107/nodes.log",
+          "bytes": 38886,
+          "sha256": "ef37fe93162f215080dcd8bf2ffd650ffe1fba37fe89792c0c4ad734fec8d3f7"
+        },
+        {
+          "path": "20260715_151107/trajectory.csv",
+          "bytes": 1228,
+          "sha256": "3ffadbc7be04266af00115ca0f56b6a0c4365d0fbca76b21e3e2a55ecebca599"
+        },
+        {
+          "path": "20260715_151610/bag/bag_0.db3",
+          "bytes": 1196032,
+          "sha256": "3041db9658aeb6a8b3c28c1edda4c30c8f413bf2852d29e5597dbe670cb7c706"
+        },
+        {
+          "path": "20260715_151610/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260715_151610/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_151610/bag/metadata.yaml",
+          "bytes": 3306,
+          "sha256": "054216b4799a2401980e1869223129810df3012c960e99a1e2d89f6b4361195f"
+        },
+        {
+          "path": "20260715_151610/map.pgm",
+          "bytes": 95895,
+          "sha256": "04f7eb3b4646dabba1bfe97e8faa2790b759244b33097255566fbc1a860a7a2f"
+        },
+        {
+          "path": "20260715_151610/map.yaml",
+          "bytes": 138,
+          "sha256": "d115c1e7d252ced6f324e4c0574e2a4e9e3c82e6714eaf358ef56c68b51639c9"
+        },
+        {
+          "path": "20260715_151610/metadata.txt",
+          "bytes": 110,
+          "sha256": "a3a01ab722e9c12c0149fff54dc61d2a8c34093855a9db051c2ac542172ea14f"
+        },
+        {
+          "path": "20260715_151610/nodes.log",
+          "bytes": 9293,
+          "sha256": "e6ad669b52a65f577978bc7f5a330249c7612c7007f938d6cd0981b23cecfe36"
+        },
+        {
+          "path": "20260715_151610/trajectory.csv",
+          "bytes": 18,
+          "sha256": "166e629bef36f4ee6e1757187559e1ab6a252d13e03c272b517c6a3bd958b5ad"
+        },
+        {
+          "path": "20260715_151712/bag/bag_0.db3",
+          "bytes": 151552,
+          "sha256": "c10dc4e2d142561fb508964b627266a060a07a8ace788656645266b47d86e243"
+        },
+        {
+          "path": "20260715_151712/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260715_151712/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_151712/bag/metadata.yaml",
+          "bytes": 2996,
+          "sha256": "fc4d25787524eca7aea674da9552eede3bb8c99a33f94871d6c2c20833965774"
+        },
+        {
+          "path": "20260715_151712/map.pgm",
+          "bytes": 147471,
+          "sha256": "2dbf7f2d3462514f1cd0333c2c4f9ad548a28ddb388b528776faa11da39a90c0"
+        },
+        {
+          "path": "20260715_151712/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260715_151712/metadata.txt",
+          "bytes": 106,
+          "sha256": "33b61725cfddd8ab1c763a37e66e0120501ea05fb3071c2b3536f9adb4d17eea"
+        },
+        {
+          "path": "20260715_151712/nodes.log",
+          "bytes": 3772,
+          "sha256": "c8999494d78b56620f993210091762cdd36e7c63eb7ca39283ad34bfbfaa9b3f"
+        },
+        {
+          "path": "20260715_151712/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260715_152009/bag/bag_0.db3",
+          "bytes": 29843456,
+          "sha256": "9d129d97dd97888b6c49b72f08b0f0cd97b1a35cdde64622ca85a2c3b310174c"
+        },
+        {
+          "path": "20260715_152009/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260715_152009/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_152009/bag/metadata.yaml",
+          "bytes": 3314,
+          "sha256": "551e667b1ec948a47752914d7908eb3a7623d415f7e400870ce22c37682d5bcd"
+        },
+        {
+          "path": "20260715_152009/map.pgm",
+          "bytes": 745487,
+          "sha256": "93541f815c130f88d3a78b883a84036780cbffafeb54e05ccbdcdf5aef90b7d2"
+        },
+        {
+          "path": "20260715_152009/map.yaml",
+          "bytes": 154,
+          "sha256": "37b85a7a2bc143e8406a201c3b7003ce81dbec20e8b380e984dab2d81a0d6242"
+        },
+        {
+          "path": "20260715_152009/metadata.txt",
+          "bytes": 106,
+          "sha256": "f1c930165a0d88034c9e535d33e06a1cfe7ea998421e86f0371a07b950be3db5"
+        },
+        {
+          "path": "20260715_152009/nodes.log",
+          "bytes": 1112627,
+          "sha256": "2026f44be73155e9b5e9c2f9aef9ab8fca6d677556b43a35d2c5c3d3f92547ca"
+        },
+        {
+          "path": "20260715_152009/trajectory.csv",
+          "bytes": 6619,
+          "sha256": "e781050beaf8ce5ab9523a5fbd80d0c858d3700f99605eff09886580843b402a"
+        },
+        {
+          "path": "20260715_152553/bag/bag_0.db3",
+          "bytes": 229376,
+          "sha256": "9a283e1cf8fb90c42d46b283e48a2cff9052aa17e383f6e418d7764c3c90739b"
+        },
+        {
+          "path": "20260715_152553/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260715_152553/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_152553/bag/metadata.yaml",
+          "bytes": 2689,
+          "sha256": "6693cd34c689f9e24f0cc48f6912bdc5273fb85b0f917778c07995381dff08d6"
+        },
+        {
+          "path": "20260715_152553/map.pgm",
+          "bytes": 4539,
+          "sha256": "03e737794d8e48fc93cb80205b7008e7e4c5a29138e92485a7e0b760105c1955"
+        },
+        {
+          "path": "20260715_152553/map.yaml",
+          "bytes": 139,
+          "sha256": "de43a958ea2892b8af633042d2d31cc11b62bdc3bfdbd21b5c5bda18ef4fdb04"
+        },
+        {
+          "path": "20260715_152553/metadata.txt",
+          "bytes": 108,
+          "sha256": "6f36b088670aa230b888b9f88775c8b635cff3d810fdd1383e7288b068def21d"
+        },
+        {
+          "path": "20260715_152553/nodes.log",
+          "bytes": 9175,
+          "sha256": "1c1f6e08c76223e8bab1a45db906d9b104263ecea01541f7808133435be070c5"
+        },
+        {
+          "path": "20260715_152553/trajectory.csv",
+          "bytes": 17,
+          "sha256": "759a8700346717980f4f140c9c13f1c1d90cf206b64a37b8a851132269e191d5"
+        },
+        {
+          "path": "20260715_152603/bag/bag_0.db3",
+          "bytes": 27803648,
+          "sha256": "bd80083d335a4a529ffc25800f9a9831c390c494e6c596dac4deb43796306d1f"
+        },
+        {
+          "path": "20260715_152603/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260715_152603/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260715_152603/bag/metadata.yaml",
+          "bytes": 2704,
+          "sha256": "8d1bde4653672464d9d07bd1cac5545861ece513aaa7603134540a3d824a53b9"
+        },
+        {
+          "path": "20260715_152603/map.pgm",
+          "bytes": 283881,
+          "sha256": "979113b35330f8a1eae2dcb7a08601bd5481feadd022649ae0bf7756d10b6ffd"
+        },
+        {
+          "path": "20260715_152603/map.yaml",
+          "bytes": 153,
+          "sha256": "d1c119ddb0ae589329539d388c6b274e57180f51107c9d186e42ee8e31d964dc"
+        },
+        {
+          "path": "20260715_152603/metadata.txt",
+          "bytes": 110,
+          "sha256": "7d28bfe3b43d609fbd347990f4e0e34c99bfdafd54b84b1ea2604e147715ce69"
+        },
+        {
+          "path": "20260715_152603/nodes.log",
+          "bytes": 389085,
+          "sha256": "430b686631f2dee1d2c0b5675f64c352063db833efb32a027f982532b3e50059"
+        },
+        {
+          "path": "20260715_152603/trajectory.csv",
+          "bytes": 5302,
+          "sha256": "d62e0fda80dff9db5fb769e84500abccd2606df72378e5210d4d90654bb377a6"
+        },
+        {
+          "path": "20260717_131345/bag/bag_0.db3",
+          "bytes": 32149504,
+          "sha256": "cf40645409a22658e885ce4256587c93cc8f138d61fae30a4a65a99954bfdd8a"
+        },
+        {
+          "path": "20260717_131345/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260717_131345/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260717_131345/bag/metadata.yaml",
+          "bytes": 3619,
+          "sha256": "5287c612d6b1aea3a313513de22054f9e706c2ce1923100d8c183de29abd121a"
+        },
+        {
+          "path": "20260717_131345/map.pgm",
+          "bytes": 491535,
+          "sha256": "c44814606b1b7c94b8c458992efe2979fd05740903fde869341bb7e468e3c667"
+        },
+        {
+          "path": "20260717_131345/map.yaml",
+          "bytes": 140,
+          "sha256": "dbdbd14d71d40cff0da66932e32e24807bcba95d0719424471f1597b9f020df2"
+        },
+        {
+          "path": "20260717_131345/metadata.txt",
+          "bytes": 106,
+          "sha256": "8840dc520bfd8c10365824c18178887343d65a13bc808bb435e2c94ac602af1c"
+        },
+        {
+          "path": "20260717_131345/nodes.log",
+          "bytes": 1187412,
+          "sha256": "bd9613dfdaf31d8cbc9bef61b4d7e5c82b2b0e6c95043f4de9a8ae82980fc16d"
+        },
+        {
+          "path": "20260717_131345/trajectory.csv",
+          "bytes": 7584,
+          "sha256": "6d46e17d1281bd2e9e3a8e9f40e4c83e17347e26562481f6dea25bfd07204253"
+        },
+        {
+          "path": "20260717_132531/bag/bag_0.db3",
+          "bytes": 4747264,
+          "sha256": "95140fd2ae8f1a38320ad56a1d0044daa9b793cd380e16b979daa5c1dd03d5d4"
+        },
+        {
+          "path": "20260717_132531/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260717_132531/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260717_132531/bag/metadata.yaml",
+          "bytes": 3917,
+          "sha256": "0990c17dd8cee3d57da97cee04809ee927093a2f25f8b071f34475bec32eca38"
+        },
+        {
+          "path": "20260717_132531/map.pgm",
+          "bytes": 16181,
+          "sha256": "f40c87e166f85603e47d9942fb8c3d10eb69a20434703939520612fc8a1b16ab"
+        },
+        {
+          "path": "20260717_132531/map.yaml",
+          "bytes": 151,
+          "sha256": "7a33860e20094cec8ccacabbb665291d337f988eccecf430091cbe8ca8d5fe79"
+        },
+        {
+          "path": "20260717_132531/metadata.txt",
+          "bytes": 106,
+          "sha256": "0ab5e4cf486863d7bc0b5c8539be881e4dec1d6cb63bbd36e202bdedbaba9942"
+        },
+        {
+          "path": "20260717_132531/nodes.log",
+          "bytes": 10302,
+          "sha256": "1f00b30dbf4cc49a584cd42a599fa644b974817daec9418bc3e340a4261dc68b"
+        },
+        {
+          "path": "20260717_132531/trajectory.csv",
+          "bytes": 664,
+          "sha256": "68ba22a8c61982355188ac4d5b030ce408717df587e78a579bb34afe48aa565c"
+        },
+        {
+          "path": "20260717_133038/bag/bag_0.db3",
+          "bytes": 15310848,
+          "sha256": "2d3d10aef220c4053a96c06a9acdb4445fa1557ffe683d948d3010924373558a"
+        },
+        {
+          "path": "20260717_133038/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260717_133038/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260717_133038/bag/metadata.yaml",
+          "bytes": 2705,
+          "sha256": "247b26da4ea16a5f46b59ffd5bb3be01de99026622285af7458d2640211370e4"
+        },
+        {
+          "path": "20260717_133038/map.pgm",
+          "bytes": 147471,
+          "sha256": "59013fd288ec5a6ebec5217235b84c0f3f9accb16d5d859952cf11b382bc7b7d"
+        },
+        {
+          "path": "20260717_133038/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260717_133038/metadata.txt",
+          "bytes": 106,
+          "sha256": "931ed8ff4174e61e88a05694f8a98825418088b3dd2296f251a63ce4d2ef5dc0"
+        },
+        {
+          "path": "20260717_133038/nodes.log",
+          "bytes": 363518,
+          "sha256": "325e627493ea562efc74f74c4de4b14e67b48a38e52f553ce3bb65f7a71c7e05"
+        },
+        {
+          "path": "20260717_133038/trajectory.csv",
+          "bytes": 390,
+          "sha256": "ae8fb14fabb86a1f061941247a8f161bfffbc1ee34687ced777979d260c2e905"
+        },
+        {
+          "path": "20260717_133322/bag/bag_0.db3",
+          "bytes": 14327808,
+          "sha256": "8709429f6a5d2c9f3619637ae6d4f1abe6f5765739a3afe70719ee84df344d09"
+        },
+        {
+          "path": "20260717_133322/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260717_133322/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260717_133322/bag/metadata.yaml",
+          "bytes": 3008,
+          "sha256": "4a15ea71f24139774a3b0067ff224513ebb9b3f922a5265384622a589d587bb3"
+        },
+        {
+          "path": "20260717_133322/map.pgm",
+          "bytes": 147471,
+          "sha256": "e964256ad22c208a80ef1b8ee1103a25dbae12b7dc03abb73878af1009e92309"
+        },
+        {
+          "path": "20260717_133322/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260717_133322/metadata.txt",
+          "bytes": 106,
+          "sha256": "e6252f34086db1780020456fa0850c86cb1399091cc985af378faac7a3a83867"
+        },
+        {
+          "path": "20260717_133322/nodes.log",
+          "bytes": 225492,
+          "sha256": "c39743bac99e8f3e7d349eeed014e6d8f6af2185470dc706ee558c7d1e21e0d6"
+        },
+        {
+          "path": "20260717_133322/trajectory.csv",
+          "bytes": 432,
+          "sha256": "aebdbb28ad874900336b78cb65dbbccaf7a79f1754b3691c9cf8ef842696a6ca"
+        },
+        {
+          "path": "20260717_133555/bag/bag_0.db3",
+          "bytes": 15282176,
+          "sha256": "dcefa507c698a915b4ccbf49652dec88d63ab033f3a54f7b08a74dc014eb3246"
+        },
+        {
+          "path": "20260717_133555/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260717_133555/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260717_133555/bag/metadata.yaml",
+          "bytes": 3008,
+          "sha256": "c99033e0eaa8176ac7f44edd880635f8b1bbe55eab03c3bd6d5bd158a6f0a0da"
+        },
+        {
+          "path": "20260717_133555/map.pgm",
+          "bytes": 147471,
+          "sha256": "0eceeb2bd6f72b1f9bb3ed9e24d52abdb7a06958bbb3bedc4ee123e62ab9c095"
+        },
+        {
+          "path": "20260717_133555/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260717_133555/metadata.txt",
+          "bytes": 106,
+          "sha256": "0f2c6d6082cac2bd2514c5e6ebdab9df3c5a485da1b341775f75e29dff2ec663"
+        },
+        {
+          "path": "20260717_133555/nodes.log",
+          "bytes": 307323,
+          "sha256": "f89ff8dedaf1ff88646fd58e257ea742c9297216329e93c7a956a35740126ced"
+        },
+        {
+          "path": "20260717_133555/trajectory.csv",
+          "bytes": 324,
+          "sha256": "1a626f802bec2645fe18afcdac17a7b0d2130722e7e61dd23b61aa924daa5c55"
+        },
+        {
+          "path": "20260719_162248/bag/bag_0.db3",
+          "bytes": 2465792,
+          "sha256": "ef97595ef8eedde55a5e822f94ae3f661139ec6547d92931995a7d22d14675b9"
+        },
+        {
+          "path": "20260719_162248/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260719_162248/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260719_162248/bag/metadata.yaml",
+          "bytes": 3917,
+          "sha256": "ee675e0d9d194eb157cc1a97b3e8d223252d9da52cb683b02574eee8f7ec70a7"
+        },
+        {
+          "path": "20260719_162248/map.pgm",
+          "bytes": 147471,
+          "sha256": "216ca36544e400aec076d1d8862d466824a0560d3db892b347d4e1f00dc07a83"
+        },
+        {
+          "path": "20260719_162248/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260719_162248/metadata.txt",
+          "bytes": 123,
+          "sha256": "e415dca2e33a46604faa4e8cad8085e377620d898d4f6fd4fee6ec0712cccce2"
+        },
+        {
+          "path": "20260719_162248/nodes.log",
+          "bytes": 7107,
+          "sha256": "88b3085c74a50219972be79bf2311145900946199a2856deef52dc313e78f12b"
+        },
+        {
+          "path": "20260719_162248/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260719_182605/bag/bag_0.db3",
+          "bytes": 831488,
+          "sha256": "b2db67fd79ad2a5a124180480ed4ab405764a74a5779b249629d1dbd94a9130f"
+        },
+        {
+          "path": "20260719_182605/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260719_182605/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260719_182605/bag/metadata.yaml",
+          "bytes": 2088,
+          "sha256": "90626adf1033e7a07166ac1532386f6ead00804f4154b123e564e5c08e485a49"
+        },
+        {
+          "path": "20260719_182605/metadata.txt",
+          "bytes": 99,
+          "sha256": "07983c848a07890e5625c93ac5a529c01ce7dbcecd45ae6fe28b244bbc1e04cd"
+        },
+        {
+          "path": "20260719_182605/nodes.log",
+          "bytes": 11369,
+          "sha256": "8424dc5f5b502c3de0cc0e93d3ff016a74e5d687c5bacf39b99e0b0d8d35f1b3"
+        },
+        {
+          "path": "20260719_183007/bag/bag_0.db3",
+          "bytes": 2478080,
+          "sha256": "1a9b5b0d87d269f238de3eebe085bed325d745cdd0bf31cfe7e4ff9051f6980f"
+        },
+        {
+          "path": "20260719_183007/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260719_183007/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260719_183007/bag/metadata.yaml",
+          "bytes": 2394,
+          "sha256": "bc0e4967dfb566c7d76498e248ba6e28306bcb22aaccee981cc1bdf2e66ca1bb"
+        },
+        {
+          "path": "20260719_183007/map.pgm",
+          "bytes": 147471,
+          "sha256": "2ef3eabd312d07f34106baaefbb01ff729ec0adea3c3e696aaddba1344cb0dce"
+        },
+        {
+          "path": "20260719_183007/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260719_183007/metadata.txt",
+          "bytes": 123,
+          "sha256": "f2ebc769a6433c6643ba4d56dfe6b2d086dec01891295b6a1f43f299970c140d"
+        },
+        {
+          "path": "20260719_183007/nodes.log",
+          "bytes": 7100,
+          "sha256": "bbaba3a07a54014ac068f3d29f4375c8ee97f15c857a06910a331c5174726c04"
+        },
+        {
+          "path": "20260719_183007/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260719_183130/bag/bag_0.db3",
+          "bytes": 29011968,
+          "sha256": "6b9a33b2b3cbeaae2bce831837295ca79f793f738ddb28fe4c398d5d0706279b"
+        },
+        {
+          "path": "20260719_183130/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260719_183130/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260719_183130/bag/metadata.yaml",
+          "bytes": 2704,
+          "sha256": "3059d7d27629cd253a0133b9f12f0f9b35e664c93e19eaba3a6fdc3fe5dcdfa9"
+        },
+        {
+          "path": "20260719_183130/map.pgm",
+          "bytes": 2421,
+          "sha256": "8374261341ecd34a2f153833ae3cf1d298610629b34c92a722bcbf5f2138502d"
+        },
+        {
+          "path": "20260719_183130/map.yaml",
+          "bytes": 154,
+          "sha256": "79f856ebc16ec91e150ea5f126450b0f87d898bc825cc8d8c53a200dae553ef0"
+        },
+        {
+          "path": "20260719_183130/metadata.txt",
+          "bytes": 125,
+          "sha256": "96c571e5690614a9b71b843e12ecf260ac12586342a1c2726154ea89c0a76f9c"
+        },
+        {
+          "path": "20260719_183130/nodes.log",
+          "bytes": 363596,
+          "sha256": "4e23814439d0eced65faa2b5f7c8375a9afad59d238863a00e70911f6b7ac51e"
+        },
+        {
+          "path": "20260719_183130/trajectory.csv",
+          "bytes": 17,
+          "sha256": "abe1ad3dc07c252ab2ec4d39bc910dd9680f04e0ab567ab9d0ee0dcb7201b6f4"
+        },
+        {
+          "path": "20260719_183829/bag/bag_0.db3",
+          "bytes": 2523136,
+          "sha256": "8bfca45c7ddc8d699abe0e2eee6f0d96d29f1d56a1623f22efcfc61527cc9855"
+        },
+        {
+          "path": "20260719_183829/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260719_183829/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260719_183829/bag/metadata.yaml",
+          "bytes": 2697,
+          "sha256": "2a9582871d943f7939770c3064b6864018a4e96f7d5152f667fd123ae6c8bfd8"
+        },
+        {
+          "path": "20260719_183829/map.pgm",
+          "bytes": 147471,
+          "sha256": "4c2d927e043bb58be5eaf8782374e8cb1daf96d58baf82f7a688a62f6eac2715"
+        },
+        {
+          "path": "20260719_183829/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260719_183829/metadata.txt",
+          "bytes": 123,
+          "sha256": "fad0ceaf844fdb1101d729b68ece6e3cd613c3b90f7830669871239f5ff26de7"
+        },
+        {
+          "path": "20260719_183829/nodes.log",
+          "bytes": 7051,
+          "sha256": "2f364c5a42e68e5a4de2e11fb35f282c2bd4f97de61b257a345a4f7e87271bf4"
+        },
+        {
+          "path": "20260719_183829/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260720_111054/bag/bag_0.db3",
+          "bytes": 16384,
+          "sha256": "711d879f500d23a33c7e40d018b21fe4053aae26abe0d0949af65e02d567bb38"
+        },
+        {
+          "path": "20260720_111054/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_111054/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_111054/bag/metadata.yaml",
+          "bytes": 310,
+          "sha256": "6b1e02e2aab41f734d1a59f1f6c8dfbcbf94ac529ca81fb05f0b30b563533baa"
+        },
+        {
+          "path": "20260720_111054/metadata.txt",
+          "bytes": 95,
+          "sha256": "4feb58407a9e9d3717ac53eda192a8b8ee8037864985cd7d997db7cb24c5fe69"
+        },
+        {
+          "path": "20260720_111054/nodes.log",
+          "bytes": 5986,
+          "sha256": "ae18ca7e9e90b1fc28aaa9329e30a09db4a433a0f8492c70d6af295d3b1c2396"
+        },
+        {
+          "path": "20260720_111314/bag/bag_0.db3",
+          "bytes": 782336,
+          "sha256": "cf3a04bb80e77c33d64683283e8fe7eec60457608ddd40a653504e0713225c1c"
+        },
+        {
+          "path": "20260720_111314/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_111314/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_111314/bag/metadata.yaml",
+          "bytes": 1437,
+          "sha256": "2992db1e54d39a51f216f0fe93f6a62a3ccad554d564b3808255756c0ca11974"
+        },
+        {
+          "path": "20260720_111314/metadata.txt",
+          "bytes": 95,
+          "sha256": "8fdea5410e7c39cea7a7fcb698603b8198274d31299754e47290d37ecff5e0bd"
+        },
+        {
+          "path": "20260720_111314/nodes.log",
+          "bytes": 13913,
+          "sha256": "1749ac1d0df68087148c208255026797ba38dfa713da1ca98447e86c811867dd"
+        },
+        {
+          "path": "20260720_111334/metadata.txt",
+          "bytes": 95,
+          "sha256": "3c508e92e04379f928823f20627dad8954200b6d85f6fb3c7fadf1b772015cfb"
+        },
+        {
+          "path": "20260720_111334/nodes.log",
+          "bytes": 2203,
+          "sha256": "d26cd85532b646f93d6e460229e8ebd35a3164294e38837d7c0a5cc99fd3a9fa"
+        },
+        {
+          "path": "20260720_113200/bag/bag_0.db3",
+          "bytes": 2592768,
+          "sha256": "acb519d8a85b486b0c0a802aa017e49c0dc609ca3c4b915b6d2ae7c501b46a4c"
+        },
+        {
+          "path": "20260720_113200/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_113200/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_113200/bag/metadata.yaml",
+          "bytes": 4656,
+          "sha256": "00d96a7b6b93720165f94f1ed654e3a789cae7e476a61dea7dd75207e2b3326c"
+        },
+        {
+          "path": "20260720_113200/map.pgm",
+          "bytes": 147471,
+          "sha256": "2a4ecdc84da55eca4ebe71636450a89c12145fd43ed23f41ff0dc4c1828e3f95"
+        },
+        {
+          "path": "20260720_113200/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260720_113200/metadata.txt",
+          "bytes": 123,
+          "sha256": "921a676c2c10defeabcbbe70211c4a5e3b5d4189e5c79dc9e1e78929b05bdc6a"
+        },
+        {
+          "path": "20260720_113200/nodes.log",
+          "bytes": 11115,
+          "sha256": "a3284ffcc30c1f3fb568c0751c9f2df5c9ad6c904e4877686b67bbbd3536b653"
+        },
+        {
+          "path": "20260720_113200/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260720_113835/bag/bag_0.db3",
+          "bytes": 3379200,
+          "sha256": "cdf3b9f83bb947fc3690c4875c8241edc495f0ce03b6757408906d30b60d25dd"
+        },
+        {
+          "path": "20260720_113835/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_113835/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_113835/bag/metadata.yaml",
+          "bytes": 4354,
+          "sha256": "4da88ff499a60232901036ba58fa8d6edcc35f9211d2b8b93d9576905208c98f"
+        },
+        {
+          "path": "20260720_113835/map.pgm",
+          "bytes": 3685,
+          "sha256": "e537d1273053cef078b16344f4bd01deb7f5bc84fc8eb0bf5c5c0caaf0204d1a"
+        },
+        {
+          "path": "20260720_113835/map.yaml",
+          "bytes": 154,
+          "sha256": "bf0d2b2459ddda038b4f0472589b5f75bded26e1b26ecf48b8d5566394010dc1"
+        },
+        {
+          "path": "20260720_113835/metadata.txt",
+          "bytes": 125,
+          "sha256": "d4a868c599c1fe130ebb8c958147addc8b639c7984b1d64d5acaa3b105308d08"
+        },
+        {
+          "path": "20260720_113835/nodes.log",
+          "bytes": 17294,
+          "sha256": "7c5f34680df36479dc056ad99401093f47d57d025b58fa04ed15db4b2d807326"
+        },
+        {
+          "path": "20260720_113835/trajectory.csv",
+          "bytes": 16,
+          "sha256": "2db7b1fd96d05776421f0dfdf98667e8afc64b8bde47133d589cbbf8efe4099f"
+        },
+        {
+          "path": "20260720_123519_slam_toolbox/bag/bag_0.db3",
+          "bytes": 2568192,
+          "sha256": "645c8c71fb4f6558fc3e617b501ddd3a8997e88bb7e7f4eff28298b83e5b1aec"
+        },
+        {
+          "path": "20260720_123519_slam_toolbox/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_123519_slam_toolbox/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_123519_slam_toolbox/bag/metadata.yaml",
+          "bytes": 4050,
+          "sha256": "1aacaad65ee47adbac147537602485a626d478c976c8a7a1ebd5861809615bca"
+        },
+        {
+          "path": "20260720_123519_slam_toolbox/map.pgm",
+          "bytes": 2268,
+          "sha256": "abd82d7e201988395cec7f5cbe734b403fdbc2ba23bbcf1774136605962d0497"
+        },
+        {
+          "path": "20260720_123519_slam_toolbox/map.yaml",
+          "bytes": 154,
+          "sha256": "18e3eeb2ee9e0d949455567385354e4bf873866897d711a3d61fe981cd1f1925"
+        },
+        {
+          "path": "20260720_123519_slam_toolbox/metadata.txt",
+          "bytes": 190,
+          "sha256": "018f4ea003cfc6ef024a34c84959b85237f727049ff04124a81a17460bc74157"
+        },
+        {
+          "path": "20260720_123519_slam_toolbox/nodes.log",
+          "bytes": 3157,
+          "sha256": "9760f6e9e20876ff246b35b3b98d36937ed511a882e7af164a6f38b4700b25da"
+        },
+        {
+          "path": "20260720_123519_slam_toolbox/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260720_123651_rtabmap/bag/bag_0.db3",
+          "bytes": 2895872,
+          "sha256": "5a488312ca5f6367d17c72bba83d0772d01ae405bb87f579b726896fec3fa23a"
+        },
+        {
+          "path": "20260720_123651_rtabmap/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_123651_rtabmap/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_123651_rtabmap/bag/metadata.yaml",
+          "bytes": 7092,
+          "sha256": "6ad4ba9f40b565b53026c198d61e3fe4106c29651620be8473ae8e892adc69ba"
+        },
+        {
+          "path": "20260720_123651_rtabmap/map.pgm",
+          "bytes": 23251,
+          "sha256": "1e48996caa3eb109708e55f68926e86e8c154b2be8c544e6567b732c3bef6362"
+        },
+        {
+          "path": "20260720_123651_rtabmap/map.yaml",
+          "bytes": 153,
+          "sha256": "30df6f61386fb903828337cd3886d5a1f921afdf32c2f15c5a3f62c789fb8130"
+        },
+        {
+          "path": "20260720_123651_rtabmap/metadata.txt",
+          "bytes": 187,
+          "sha256": "0e912e841c12035a59984bfd898e161409a6bbc909feb8dcdafc7955ef0f6baf"
+        },
+        {
+          "path": "20260720_123651_rtabmap/nodes.log",
+          "bytes": 24113,
+          "sha256": "2f704228caad6076f6703f58f1689fd3276fd1c22b5e639d0077c6380284023c"
+        },
+        {
+          "path": "20260720_123651_rtabmap/rtabmap.db",
+          "bytes": 2224128,
+          "sha256": "dde605039a7ef0ff522030c828d47f1832a11684253b3ea8480a6afcab0290ff"
+        },
+        {
+          "path": "20260720_123651_rtabmap/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260720_123826_gmapping/bag/bag_0.db3",
+          "bytes": 1789952,
+          "sha256": "0f5978d4199ebd49013e2cda04e47dd7aaabc4c6ff79b614405e490b4c049b57"
+        },
+        {
+          "path": "20260720_123826_gmapping/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_123826_gmapping/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_123826_gmapping/bag/metadata.yaml",
+          "bytes": 5264,
+          "sha256": "02a536d72de9ab7662e3fdd71a336f645426fb456805d521d739ed236e1f5484"
+        },
+        {
+          "path": "20260720_123826_gmapping/map.pgm",
+          "bytes": 147471,
+          "sha256": "b8647421c5c9353888ca130c063dbbfe5b0d9d218883d009822e6a49fa17a224"
+        },
+        {
+          "path": "20260720_123826_gmapping/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260720_123826_gmapping/metadata.txt",
+          "bytes": 180,
+          "sha256": "43efa5ea292e7cd545e94108b397e8ff967f4c6cca3fd5b25838eec5c7bc63f2"
+        },
+        {
+          "path": "20260720_123826_gmapping/nodes.log",
+          "bytes": 8537,
+          "sha256": "0ea5d53b234cbb820d2410914ac7f4ea35472ccd68ec3c76d0a3fcf0e6df6d55"
+        },
+        {
+          "path": "20260720_123826_gmapping/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260720_123926_cartographer/bag/bag_0.db3",
+          "bytes": 1855488,
+          "sha256": "9d9ba5c9dd9188795c7e6d5729f93f8e8f6ba218fb02a64127c9cfe65b51cbd7"
+        },
+        {
+          "path": "20260720_123926_cartographer/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_123926_cartographer/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_123926_cartographer/bag/metadata.yaml",
+          "bytes": 7396,
+          "sha256": "0709ee81c43effae712fe0a0c15186fe14cacd5c641d294ac5df76ef08cfd2c0"
+        },
+        {
+          "path": "20260720_123926_cartographer/map.pgm",
+          "bytes": 4836,
+          "sha256": "b05fbe2fba1dc6eefa4e05c6da36e7bf75c7f6b175b285e41904062d0ff1b055"
+        },
+        {
+          "path": "20260720_123926_cartographer/map.yaml",
+          "bytes": 140,
+          "sha256": "25ca54340ecfafd735c3230a2a67211d9e3ad271e7622efa96192fc70b9eb8b5"
+        },
+        {
+          "path": "20260720_123926_cartographer/metadata.txt",
+          "bytes": 190,
+          "sha256": "04ed46f41d02e7014f3cf6d043b5de8928686c2d22fe6339c463722bca722ad0"
+        },
+        {
+          "path": "20260720_123926_cartographer/nodes.log",
+          "bytes": 10326,
+          "sha256": "7c76673509723a1a287b43492a944e51ae48489a2e7b00604aa154a55ab45f8a"
+        },
+        {
+          "path": "20260720_123926_cartographer/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260720_131652_gmapping/bag/bag_0.db3",
+          "bytes": 8298496,
+          "sha256": "6af03a15cab03ee6edd71ef944b822409fb97f080a4bb0432569da173ac73eac"
+        },
+        {
+          "path": "20260720_131652_gmapping/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_131652_gmapping/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_131652_gmapping/bag/metadata.yaml",
+          "bytes": 5879,
+          "sha256": "62a11f98eb97da37caa2652222c006236e13eacae56579700f4a33c47cff2f72"
+        },
+        {
+          "path": "20260720_131652_gmapping/map.pgm",
+          "bytes": 147471,
+          "sha256": "d9201ae8a95d4b3a4bae68d12363dc9b8e0956633fb0bd80c9492a8da4bc1117"
+        },
+        {
+          "path": "20260720_131652_gmapping/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260720_131652_gmapping/metadata.txt",
+          "bytes": 180,
+          "sha256": "f1e04c669774b3b11b502985813233006ae332d4ca0b7a90f0c45bf67aaff4d3"
+        },
+        {
+          "path": "20260720_131652_gmapping/nodes.log",
+          "bytes": 25398,
+          "sha256": "c51734e26430bc3f98e1fdb9eccb275684ea8e11128c5308a47010159888a8b4"
+        },
+        {
+          "path": "20260720_131652_gmapping/trajectory.csv",
+          "bytes": 782,
+          "sha256": "708169671436535d7c46efa4bb37733871a366f4d98a0fde0c187a14b407a5ce"
+        },
+        {
+          "path": "20260720_131814_slam_toolbox/bag/bag_0.db3",
+          "bytes": 2420736,
+          "sha256": "a8c2fb401269915d5b3b78f362cc1a0d131a7f732fb21e517878b7fbbf9c62b7"
+        },
+        {
+          "path": "20260720_131814_slam_toolbox/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_131814_slam_toolbox/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_131814_slam_toolbox/bag/metadata.yaml",
+          "bytes": 5570,
+          "sha256": "f9a03ef191044b98b4b9bde185879687a19a01d44dd056cffb4eb05f11992b4f"
+        },
+        {
+          "path": "20260720_131814_slam_toolbox/map.pgm",
+          "bytes": 2514,
+          "sha256": "be38e789375376909cc3cc8056c308bcdcbe9b83a36591e2372097f03119f1ed"
+        },
+        {
+          "path": "20260720_131814_slam_toolbox/map.yaml",
+          "bytes": 153,
+          "sha256": "3010c4640429b78fdbda37981831b86d34c79dd295eb4f269b9be37de17febdb"
+        },
+        {
+          "path": "20260720_131814_slam_toolbox/metadata.txt",
+          "bytes": 190,
+          "sha256": "0351c5515742f9cd271e76aafd77edeea8f286ce88643e5ed41072faaee4fef2"
+        },
+        {
+          "path": "20260720_131814_slam_toolbox/nodes.log",
+          "bytes": 3023,
+          "sha256": "99b1fe0071498331b1bbc09ad8757d9980c67bb1da2d7717dfe9f971525f1e83"
+        },
+        {
+          "path": "20260720_131814_slam_toolbox/trajectory.csv",
+          "bytes": 77,
+          "sha256": "219e58b3589965f6f3f11fd387043345afbb4fad0199fa8e8b6c162eca95edfe"
+        },
+        {
+          "path": "20260720_131846_cartographer/bag/bag_0.db3",
+          "bytes": 6991872,
+          "sha256": "e7e62306a34ff7648c9cbc77e2f14b793b3f6959afbaa74849dc736af646fae3"
+        },
+        {
+          "path": "20260720_131846_cartographer/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_131846_cartographer/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_131846_cartographer/bag/metadata.yaml",
+          "bytes": 5574,
+          "sha256": "64fbe78b5fd34d0121a16fc2757c2b0b9e54710d10e47e384c9a8008ae0cd530"
+        },
+        {
+          "path": "20260720_131846_cartographer/map.pgm",
+          "bytes": 10598,
+          "sha256": "d23dbbdc1d7f3e05a7115320edca6109cf29de399c3216b4a93dcf5326a8be70"
+        },
+        {
+          "path": "20260720_131846_cartographer/map.yaml",
+          "bytes": 140,
+          "sha256": "3b132e6c6ec978da9f21d362a429dbcb6a160851255975d32ae2c0a9209899a5"
+        },
+        {
+          "path": "20260720_131846_cartographer/metadata.txt",
+          "bytes": 191,
+          "sha256": "b5dfb4a43e688aafcce397f5dbddcfb997f371765bdb21195d3865bbea2c1b3b"
+        },
+        {
+          "path": "20260720_131846_cartographer/nodes.log",
+          "bytes": 52183,
+          "sha256": "7d5b12ad7a8fde9fc55ebd5ec5da6699fb225c2b90daf4a00400a19165ef97c8"
+        },
+        {
+          "path": "20260720_131846_cartographer/trajectory.csv",
+          "bytes": 752,
+          "sha256": "e8b57622519817a0dc9dde0a3bd564d1b49ee51d16a532f17a617978286a2d99"
+        },
+        {
+          "path": "20260720_141148_gmapping/bag/bag_0.db3",
+          "bytes": 49860608,
+          "sha256": "64085034f5725c9bf08791065fdffec2886116e4f1caf810e1de1089cfce923d"
+        },
+        {
+          "path": "20260720_141148_gmapping/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_141148_gmapping/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_141148_gmapping/bag/metadata.yaml",
+          "bytes": 6187,
+          "sha256": "4ea7b707aff354f53c6b4be8f370a12a5795b86dbe5975ac12e359236b4daebb"
+        },
+        {
+          "path": "20260720_141148_gmapping/map.pgm",
+          "bytes": 505871,
+          "sha256": "7f0d3dd7dd1724b5348bd73321b37d7c591a1f0da2fd5b7843d1a6f30d698ba7"
+        },
+        {
+          "path": "20260720_141148_gmapping/map.yaml",
+          "bytes": 140,
+          "sha256": "985666e6aa784d0c854ae5ce39fd89136fa02574b1019e94f2c3ec2cce0efa6c"
+        },
+        {
+          "path": "20260720_141148_gmapping/metadata.txt",
+          "bytes": 180,
+          "sha256": "12fd2d9ca9b0a0e9fb33b6cb3c8aa10c95ae81a539ea434da62f6a9005cc4f88"
+        },
+        {
+          "path": "20260720_141148_gmapping/nodes.log",
+          "bytes": 102797,
+          "sha256": "699d0407feb0e567fca14e6add1f8ef1352e07d30e42306e4ab41aa46030f4f4"
+        },
+        {
+          "path": "20260720_141148_gmapping/trajectory.csv",
+          "bytes": 4213,
+          "sha256": "2d53120ce9f355ae230cd062f65fb04d924938a2240eca9d0d34d3eab0529d27"
+        },
+        {
+          "path": "20260720_141919_gmapping/bag/bag_0.db3",
+          "bytes": 192512,
+          "sha256": "7de2c2aa2ae391526475747e4fdaa884ad85c72504d09799986aee67210a9259"
+        },
+        {
+          "path": "20260720_141919_gmapping/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_141919_gmapping/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_141919_gmapping/bag/metadata.yaml",
+          "bytes": 4949,
+          "sha256": "41b006e0961878bac04bba130ad96bd1c7e4b96c110d9371746a1345d572194b"
+        },
+        {
+          "path": "20260720_141919_gmapping/metadata.txt",
+          "bytes": 152,
+          "sha256": "7f37c1b910805061fb424df1dc6f347d86b7005cb8694aac3c4cedd34132f27a"
+        },
+        {
+          "path": "20260720_141919_gmapping/nodes.log",
+          "bytes": 3314,
+          "sha256": "99ce1a1d8ba677b2ff52b7d51cc9ccbc336c781513e89c55c23c0b90bc83499f"
+        },
+        {
+          "path": "20260720_141919_gmapping/trajectory.csv",
+          "bytes": 18,
+          "sha256": "20faa980b84bc159a42d2b2c6a37fbbf65115126468c43d4df1743c4aa7a980f"
+        },
+        {
+          "path": "20260720_141931_slam_toolbox/bag/bag_0.db3",
+          "bytes": 7647232,
+          "sha256": "75427ddf2025abd0aab1fcd01180778e489eb8b468d078ad9e20b979db81e289"
+        },
+        {
+          "path": "20260720_141931_slam_toolbox/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_141931_slam_toolbox/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_141931_slam_toolbox/bag/metadata.yaml",
+          "bytes": 5875,
+          "sha256": "8b3ed522283990cc4b20f30140736a2fd3a0d3a05f39814fdc8e2f0cf17d2336"
+        },
+        {
+          "path": "20260720_141931_slam_toolbox/map.pgm",
+          "bytes": 24991,
+          "sha256": "3b736df64909a0087e43b43824bf964804aae0eb3212af57a5bcd8806c83308a"
+        },
+        {
+          "path": "20260720_141931_slam_toolbox/map.yaml",
+          "bytes": 152,
+          "sha256": "ade501e9d3e0162f0e3fdce130f6fd2412d175aab925d2cdf2c0be10178f761a"
+        },
+        {
+          "path": "20260720_141931_slam_toolbox/metadata.txt",
+          "bytes": 192,
+          "sha256": "4ce55a5a1dd3bfe249a689f460d32a093cd15dffbb15b3936a1e680ef178f18a"
+        },
+        {
+          "path": "20260720_141931_slam_toolbox/nodes.log",
+          "bytes": 3154,
+          "sha256": "410075c05008f802f49ecc96562b21521250a312be83b36875331dc68f162bef"
+        },
+        {
+          "path": "20260720_141931_slam_toolbox/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260720_142050_slam_toolbox/bag/bag_0.db3",
+          "bytes": 25108480,
+          "sha256": "362c53965690e854b5aa9eb5fdf23b7721039b82d1d5bdd1b848942b86fdda2f"
+        },
+        {
+          "path": "20260720_142050_slam_toolbox/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_142050_slam_toolbox/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_142050_slam_toolbox/bag/metadata.yaml",
+          "bytes": 6491,
+          "sha256": "a573ab0bc67447eab4cdb4ac33855c11e2cb54e08dcea5c9702dbebea99c8c41"
+        },
+        {
+          "path": "20260720_142050_slam_toolbox/map.pgm",
+          "bytes": 19299,
+          "sha256": "2ea7f241400edb4572713d001ca283a84dafa51059468e0a1cbeaef43310d230"
+        },
+        {
+          "path": "20260720_142050_slam_toolbox/map.yaml",
+          "bytes": 151,
+          "sha256": "5d536b14b3d7bc329374ce0beb07316f96a45eafb687883b7a04ee54503932f1"
+        },
+        {
+          "path": "20260720_142050_slam_toolbox/metadata.txt",
+          "bytes": 191,
+          "sha256": "1a2452ec66037aa6b5e8ea713b85d8290f4f4974fcd263ffac7e69258f3b7ea3"
+        },
+        {
+          "path": "20260720_142050_slam_toolbox/nodes.log",
+          "bytes": 3154,
+          "sha256": "a76de76a79377d797767907328a24357631bfdf1b76424d65e7400e36b96b880"
+        },
+        {
+          "path": "20260720_142050_slam_toolbox/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260720_142440_rtabmap/bag/bag_0.db3",
+          "bytes": 7868416,
+          "sha256": "d469db967b341debfe57875b5f2e2f879e2e46c83ee5efdde2ca8f69be444982"
+        },
+        {
+          "path": "20260720_142440_rtabmap/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_142440_rtabmap/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_142440_rtabmap/bag/metadata.yaml",
+          "bytes": 4966,
+          "sha256": "53dc6907e9468de31d12c6d9d54d4f223b4f8d08efad3f545626d7515b4e8fed"
+        },
+        {
+          "path": "20260720_142440_rtabmap/map.pgm",
+          "bytes": 49937,
+          "sha256": "a82fe90d41a103e0e4d37bdedb81d5dbee18e031f1fdb8fc19cbbb5ae4b229b8"
+        },
+        {
+          "path": "20260720_142440_rtabmap/map.yaml",
+          "bytes": 152,
+          "sha256": "843a4352b9c1f2be199c2aa758407ac6f0ea4ce500761a13747fc1e44de1c1ab"
+        },
+        {
+          "path": "20260720_142440_rtabmap/metadata.txt",
+          "bytes": 187,
+          "sha256": "6ab67f8518a98de08c8ee9dd8b16cb8dcecfce5834f5e8a4402caa05953bdb5c"
+        },
+        {
+          "path": "20260720_142440_rtabmap/nodes.log",
+          "bytes": 50593,
+          "sha256": "aedc859728ab856ac2ada01e957778a88e03eee51b7819932ef8effb26339b0c"
+        },
+        {
+          "path": "20260720_142440_rtabmap/rtabmap.db",
+          "bytes": 7852032,
+          "sha256": "f32a1788f7c328f358674f6017b5b48843b5b3e5daa2ca5ff78b9169096c6673"
+        },
+        {
+          "path": "20260720_142440_rtabmap/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260720_142600_gmapping/bag/bag_0.db3",
+          "bytes": 14688256,
+          "sha256": "03d5654ed5bfa70c2d742992633280be916bfe2ddd5601e33192ec505f88e519"
+        },
+        {
+          "path": "20260720_142600_gmapping/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_142600_gmapping/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_142600_gmapping/bag/metadata.yaml",
+          "bytes": 5882,
+          "sha256": "a297954237fcee1693824fa9bec20ee5d612b5352141d4dcc4b4f2bcfcb6fc87"
+        },
+        {
+          "path": "20260720_142600_gmapping/map.pgm",
+          "bytes": 369679,
+          "sha256": "a00c53262a424f283a377c83d661fd984ff35531620e4b58a2fb7c5d4ddda679"
+        },
+        {
+          "path": "20260720_142600_gmapping/map.yaml",
+          "bytes": 126,
+          "sha256": "44f7e9e39566179d2bcc4b72aaaea9c3c3edd4ff24debb128f80bcd25146ad6f"
+        },
+        {
+          "path": "20260720_142600_gmapping/metadata.txt",
+          "bytes": 180,
+          "sha256": "935ae6b8477103aacef701acd851fedfec74400623824822b135ea49f0a18f54"
+        },
+        {
+          "path": "20260720_142600_gmapping/nodes.log",
+          "bytes": 38838,
+          "sha256": "d35586e7eab8fb1a854dff19f1c78749419a47e672ffd6af845b7be1bcf28ca4"
+        },
+        {
+          "path": "20260720_142600_gmapping/trajectory.csv",
+          "bytes": 1149,
+          "sha256": "6604e2c1d3d62900b057bfe1d39343f3ac52916989facce197a0959bb3bceefb"
+        },
+        {
+          "path": "20260720_142821_cartographer/bag/bag_0.db3",
+          "bytes": 31236096,
+          "sha256": "d688d74f8b794019c2bd8a65d9afe9133477fc4ead83b000c2dc229d65c0d772"
+        },
+        {
+          "path": "20260720_142821_cartographer/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260720_142821_cartographer/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260720_142821_cartographer/bag/metadata.yaml",
+          "bytes": 5579,
+          "sha256": "4baa0a7333c3a5345ad1f6042493c9ce870bc3e749c43b55cc7f20938d80128f"
+        },
+        {
+          "path": "20260720_142821_cartographer/map.pgm",
+          "bytes": 349295,
+          "sha256": "08b7616aeaee0127c07b79a22ca1d894c1031b377e619da205a4fb3fa65e5d8d"
+        },
+        {
+          "path": "20260720_142821_cartographer/map.yaml",
+          "bytes": 154,
+          "sha256": "9900556dacc1a2cd5e1b6d9dd1efa01d7765da66fdda9e017161ba03752b58b6"
+        },
+        {
+          "path": "20260720_142821_cartographer/metadata.txt",
+          "bytes": 192,
+          "sha256": "836b3325e03bea6d7c1271f60cded54eb9e63e030ca2c99d04edef5b16f01ecb"
+        },
+        {
+          "path": "20260720_142821_cartographer/nodes.log",
+          "bytes": 58038,
+          "sha256": "38a3137d60d52e984cfdada1349f57f7534064446f892942f42a88889e931f8e"
+        },
+        {
+          "path": "20260720_142821_cartographer/trajectory.csv",
+          "bytes": 2502,
+          "sha256": "e90d12a4c261e54cf484daa434e52a348a346ed658d43a0bc9e1260b8105a397"
+        },
+        {
+          "path": "20260720_143443_cartographer/metadata.txt",
+          "bytes": 164,
+          "sha256": "2507bb584c754bb642791a77012149dd48e94e2115a93179c6bb909e746ba963"
+        },
+        {
+          "path": "20260720_143443_cartographer/nodes.log",
+          "bytes": 1236,
+          "sha256": "f9bd25fa83a7d11abbbd3185db0bac2215d637fe9f3684f6a45e8dae90f0deab"
+        }
+      ]
+    },
+    {
+      "dataset": "field_20260722-23",
+      "source_path": "field_archives/field_20260722-23.tar.gz",
+      "asset_name": "field_20260722-23.tar.gz",
+      "bytes": 117626295,
+      "sha256": "1cebf3953f20f0f11ffc3a89e369b07e452e585e9bf906ed63fa4d3702951a4a",
+      "download_url": "https://github.com/HuangChenhao/ROS_LiDAR_SLAM/releases/download/v2.2.0-research/field_20260722-23.tar.gz",
+      "extract_to": "field_sessions",
+      "member_files": 105,
+      "members": [
+        {
+          "path": "20260722_002022_rtabmap/bag/bag_0.db3",
+          "bytes": 16384,
+          "sha256": "711d879f500d23a33c7e40d018b21fe4053aae26abe0d0949af65e02d567bb38"
+        },
+        {
+          "path": "20260722_002022_rtabmap/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260722_002022_rtabmap/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260722_002022_rtabmap/bag/metadata.yaml",
+          "bytes": 310,
+          "sha256": "6b1e02e2aab41f734d1a59f1f6c8dfbcbf94ac529ca81fb05f0b30b563533baa"
+        },
+        {
+          "path": "20260722_002022_rtabmap/metadata.txt",
+          "bytes": 281,
+          "sha256": "1d7a99a61710c2e8a7f3d9852355e16a52c2f47d0fd11b096bc8a93721e1334b"
+        },
+        {
+          "path": "20260722_002022_rtabmap/nodes.log",
+          "bytes": 1723,
+          "sha256": "769734846cfdef8e2ea558c5782708acd0192f469328e4ccf119da4a504c2751"
+        },
+        {
+          "path": "20260722_002239_cartographer/bag/bag_0.db3",
+          "bytes": 68472832,
+          "sha256": "b4b6314a0d9cd19dae8c44aff6f847aa13c58bb3a685b65d384b484faf52d5d7"
+        },
+        {
+          "path": "20260722_002239_cartographer/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260722_002239_cartographer/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260722_002239_cartographer/bag/metadata.yaml",
+          "bytes": 7322,
+          "sha256": "34fad8381defa2ebd51aca14f18cbe6430130899854029ee4775a419763f5603"
+        },
+        {
+          "path": "20260722_002239_cartographer/map.pgm",
+          "bytes": 425069,
+          "sha256": "7b32979059a6cc7c5d174c6d80c98d1630fc16dbd30cfa34b54d6ea450d7bc16"
+        },
+        {
+          "path": "20260722_002239_cartographer/map.yaml",
+          "bytes": 153,
+          "sha256": "03a5a1d0f7e1d93fc24b63f32e3563112b49d3baca2ab0eb006fb7ed1227902f"
+        },
+        {
+          "path": "20260722_002239_cartographer/metadata.txt",
+          "bytes": 331,
+          "sha256": "da32039853f757e3e0f2ad3c036e6c732847701f10afa8fc71ed22c8bc584317"
+        },
+        {
+          "path": "20260722_002239_cartographer/nodes.log",
+          "bytes": 594172,
+          "sha256": "7720d06c170054423532be99e4625c1daac530dd0ef63b16b57d6dfe96939f36"
+        },
+        {
+          "path": "20260722_002239_cartographer/trajectory.csv",
+          "bytes": 13860,
+          "sha256": "2074a44f82f3db1444a167dfad06c320e172b66f7b169d56c9acfb8be8182bfa"
+        },
+        {
+          "path": "20260722_003226_slam_toolbox/bag/bag_0.db3",
+          "bytes": 6733824,
+          "sha256": "a324199e1c72a9238867c233c0388b5820dbb56f8391e0b7e2651f1cbba1f0fc"
+        },
+        {
+          "path": "20260722_003226_slam_toolbox/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260722_003226_slam_toolbox/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260722_003226_slam_toolbox/bag/metadata.yaml",
+          "bytes": 7914,
+          "sha256": "1180dd7ca13ec092cff6c8be266c2290ffaa88a7afa11bb71bc6464282430a3e"
+        },
+        {
+          "path": "20260722_003226_slam_toolbox/map.pgm",
+          "bytes": 21732,
+          "sha256": "c81c76e76dcaffd7b9de7f2deb0ddd29b460d8cce58cf859a5a3157a408793b7"
+        },
+        {
+          "path": "20260722_003226_slam_toolbox/map.yaml",
+          "bytes": 152,
+          "sha256": "c24e7601dbabda8cae35fb7c5b2626049ae3a47b0366cface97e4b2f7a270938"
+        },
+        {
+          "path": "20260722_003226_slam_toolbox/metadata.txt",
+          "bytes": 331,
+          "sha256": "494e74f2ce283757f11cb82bf645000d5f5ac7cbb8c0dd49a332c27df55a18d0"
+        },
+        {
+          "path": "20260722_003226_slam_toolbox/nodes.log",
+          "bytes": 3474,
+          "sha256": "83742c67973765b14d15e2609f60a6d58e79ff608d1565b5cb1ba139eb762ead"
+        },
+        {
+          "path": "20260722_003226_slam_toolbox/trajectory.csv",
+          "bytes": 43,
+          "sha256": "12107013e4d663d9faf8bd2d285cdfedb9b447c241155397f7915e5ff7fd6d91"
+        },
+        {
+          "path": "20260722_003335_rtabmap/bag/bag_0.db3",
+          "bytes": 31563776,
+          "sha256": "3f016694b37b81f2f86de88a9da9727f3d94719d97cd41573d3965b38dbb53ce"
+        },
+        {
+          "path": "20260722_003335_rtabmap/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260722_003335_rtabmap/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260722_003335_rtabmap/bag/metadata.yaml",
+          "bytes": 6707,
+          "sha256": "aec781952bc83f99545b4665d343257bb11c95210a21e2625c63ab09baf733fd"
+        },
+        {
+          "path": "20260722_003335_rtabmap/map.pgm",
+          "bytes": 332361,
+          "sha256": "038b76d79011309bf5ab202fa70c25cde18df82a46451fecf8bbac4f7cff323b"
+        },
+        {
+          "path": "20260722_003335_rtabmap/map.yaml",
+          "bytes": 153,
+          "sha256": "f24be31c78aca33f2a57375a52e66b133ef8a85908099d0f2a9cb328f1082d49"
+        },
+        {
+          "path": "20260722_003335_rtabmap/metadata.txt",
+          "bytes": 330,
+          "sha256": "83c1a8a85424ebd194a8da7b5a55670ca87044655a4228f8f69dd2376f9dca6e"
+        },
+        {
+          "path": "20260722_003335_rtabmap/nodes.log",
+          "bytes": 285860,
+          "sha256": "e87d989a916a96f7317c434d7aa8d599140e0e52115083459bf3604054094632"
+        },
+        {
+          "path": "20260722_003335_rtabmap/rtabmap.db",
+          "bytes": 61689856,
+          "sha256": "cbb428c150890a177843237654e346766276dd096c321c006561c76879f6d3e3"
+        },
+        {
+          "path": "20260722_003335_rtabmap/trajectory.csv",
+          "bytes": 6226,
+          "sha256": "dea7b6d6cda41e56549d04a39f5a8d0f2e79423eebd7d5fa474bbf2ebc15baf1"
+        },
+        {
+          "path": "20260722_003828_cartographer/bag/bag_0.db3",
+          "bytes": 35958784,
+          "sha256": "2d05c453679e14c4671b0dfbc79273f9200e226aad1955a82c9916ba70c25c0e"
+        },
+        {
+          "path": "20260722_003828_cartographer/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260722_003828_cartographer/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260722_003828_cartographer/bag/metadata.yaml",
+          "bytes": 7317,
+          "sha256": "3ad257f4afcbf7953bada9d71bb13e2efc609180fd883acb1f53b4c49281f904"
+        },
+        {
+          "path": "20260722_003828_cartographer/map.pgm",
+          "bytes": 379231,
+          "sha256": "11b4f686ba7d776bd193167570fc35c143edec3c48c83bbc862526253c1d8b46"
+        },
+        {
+          "path": "20260722_003828_cartographer/map.yaml",
+          "bytes": 153,
+          "sha256": "b7473f0779bd9a9bbd98cf416a8a63fdda72f4e45cd4548207c2ac70c3bd4aba"
+        },
+        {
+          "path": "20260722_003828_cartographer/metadata.txt",
+          "bytes": 331,
+          "sha256": "927feb4a1865c38cd8f4f8ff141897fdab9fd034e4bd40a4a5f70e05be599c9c"
+        },
+        {
+          "path": "20260722_003828_cartographer/nodes.log",
+          "bytes": 421903,
+          "sha256": "9ac0e321bfdf6be93ae565a6d101fcaef4d3beb80e46aece8f67dcb6992fc9a5"
+        },
+        {
+          "path": "20260722_003828_cartographer/trajectory.csv",
+          "bytes": 6575,
+          "sha256": "1d6d50b5a5e04e6836c50c6fbe4ff04299cf587236a81367c8c49774c3877aae"
+        },
+        {
+          "path": "20260722_004356_gmapping/bag/bag_0.db3",
+          "bytes": 74829824,
+          "sha256": "c7494fd032933b10e7512ac518669e36a3659bd0721f9c16507d7cbffe0573fb"
+        },
+        {
+          "path": "20260722_004356_gmapping/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260722_004356_gmapping/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260722_004356_gmapping/bag/metadata.yaml",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260722_004356_gmapping/map.pgm",
+          "bytes": 1146897,
+          "sha256": "e4c13cf5086ae5643a7c8f0e7bc14a27fbc0728eaab1a476af89e779b3eac88c"
+        },
+        {
+          "path": "20260722_004356_gmapping/map.yaml",
+          "bytes": 140,
+          "sha256": "73da349b5a5fb0d70d0b4cbe54897d7c4a7c186c42b1d89496ea1bfb8a7c1da0"
+        },
+        {
+          "path": "20260722_004356_gmapping/metadata.txt",
+          "bytes": 301,
+          "sha256": "f5797c2d5cca600727243813a9e7e970443b823959df8a562b6e4d6213f2aa00"
+        },
+        {
+          "path": "20260722_004356_gmapping/nodes.log",
+          "bytes": 106100,
+          "sha256": "e957ebe2d5ccec2bb79a1ad385c9ecb5517928aa7e4b7aaf8f33ad61fee6679f"
+        },
+        {
+          "path": "20260722_004356_gmapping/trajectory.csv",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260723_223553_slam_toolbox_gear1/bag/bag_0.db3",
+          "bytes": 103489536,
+          "sha256": "1e8e5aa9eb9c23cfa42f424cb4754db0384eef7ec615519a7b95c93e92394d4b"
+        },
+        {
+          "path": "20260723_223553_slam_toolbox_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260723_223553_slam_toolbox_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260723_223553_slam_toolbox_gear1/bag/metadata.yaml",
+          "bytes": 7767,
+          "sha256": "4e4dc128ab431f4f7434dad5608fe45a5301593e536621e6fe1e4d56234019d5"
+        },
+        {
+          "path": "20260723_223553_slam_toolbox_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260723_223553_slam_toolbox_gear1/map.pgm",
+          "bytes": 2980,
+          "sha256": "1fa9851868e667ed1ad9e49fbfd1a74b47adf9e8db160b6de1b11db17805110a"
+        },
+        {
+          "path": "20260723_223553_slam_toolbox_gear1/map.yaml",
+          "bytes": 154,
+          "sha256": "713a72d6fda8366b75cd9bc57fb7f30d3fec090710de28055d80a0e17bef8ccf"
+        },
+        {
+          "path": "20260723_223553_slam_toolbox_gear1/metadata.txt",
+          "bytes": 378,
+          "sha256": "2f04f56930400b77a489411798fd2011497ecdd3b17f55b05e91f48f3de51294"
+        },
+        {
+          "path": "20260723_223553_slam_toolbox_gear1/nodes.log",
+          "bytes": 3785,
+          "sha256": "5d0b0a01e8ff43f05629ed86633596f0711c8ac2b2ab9d5ba349bc611ab97aff"
+        },
+        {
+          "path": "20260723_223553_slam_toolbox_gear1/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260723_230404_gmapping_gear1/bag/bag_0.db3",
+          "bytes": 10027008,
+          "sha256": "fadbbf51cbe3113b7e4fcbf7fb69f869c59be5c85379f45dbcaed09607299b74"
+        },
+        {
+          "path": "20260723_230404_gmapping_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260723_230404_gmapping_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260723_230404_gmapping_gear1/bag/metadata.yaml",
+          "bytes": 7448,
+          "sha256": "5adbd49ea08c57e925f07f18e47899e8f39e0e023c0c6a2df38188e2a9d4e89d"
+        },
+        {
+          "path": "20260723_230404_gmapping_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260723_230404_gmapping_gear1/map.pgm",
+          "bytes": 640015,
+          "sha256": "cf3c434abaca459c0264e5ce38a719db4f654dfbd2dbd1a5e3162b1d6987e088"
+        },
+        {
+          "path": "20260723_230404_gmapping_gear1/map.yaml",
+          "bytes": 126,
+          "sha256": "005dc8979b9155d1c105b18db5ffb4b2f6075bda91d610502d0870cb25fbd63e"
+        },
+        {
+          "path": "20260723_230404_gmapping_gear1/metadata.txt",
+          "bytes": 350,
+          "sha256": "a5826e1c228f635a732d9ffbbbe37d8a1176a7b977c8f8957d2c2a3addf0cade"
+        },
+        {
+          "path": "20260723_230404_gmapping_gear1/nodes.log",
+          "bytes": 31111,
+          "sha256": "976c9e1f9931ad57b6a511849dcaa7678b3863fc48b607b1d3fae1e0a51352e1"
+        },
+        {
+          "path": "20260723_230404_gmapping_gear1/trajectory.csv",
+          "bytes": 17,
+          "sha256": "83a8069c553233b57bc2d6b66fcdd4d6dbac27bdafe10856c879dc646733b23b"
+        },
+        {
+          "path": "20260723_230953_rtabmap_gear1/bag/bag_0.db3",
+          "bytes": 10612736,
+          "sha256": "ef9ee836baa7ca5f82451b7fcb56e1e0a553e7633a695a01ed957c559d254fce"
+        },
+        {
+          "path": "20260723_230953_rtabmap_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260723_230953_rtabmap_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260723_230953_rtabmap_gear1/bag/metadata.yaml",
+          "bytes": 4720,
+          "sha256": "143f3fd8d16ec2ff58b1fe54b49d056a9f12369d1d1f6374b45697aaf5c7e62a"
+        },
+        {
+          "path": "20260723_230953_rtabmap_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260723_230953_rtabmap_gear1/map.pgm",
+          "bytes": 47375,
+          "sha256": "654f5cede7da68e2e98933f0363f4938bf9d57e9a20db5feb1c8571f9455b361"
+        },
+        {
+          "path": "20260723_230953_rtabmap_gear1/map.yaml",
+          "bytes": 150,
+          "sha256": "28f050b6fa105c7bc91b05082ccb4d39f5123e984d9ed475e545d48bd7accff0"
+        },
+        {
+          "path": "20260723_230953_rtabmap_gear1/metadata.txt",
+          "bytes": 381,
+          "sha256": "a1a432f8b1d6946385f6fbf1d691a8b7bcb3f1e9611a8f13144b854c7278ee20"
+        },
+        {
+          "path": "20260723_230953_rtabmap_gear1/nodes.log",
+          "bytes": 50725,
+          "sha256": "f62b03b5e73dfcef2b3058fd28fc5befb8f9065110198164f82a932a8f886444"
+        },
+        {
+          "path": "20260723_230953_rtabmap_gear1/rtabmap.db",
+          "bytes": 5750784,
+          "sha256": "517de5af50b98fbb325f79ca2e074e8caeca3f03e0aaae52801ee4c4ef223e2b"
+        },
+        {
+          "path": "20260723_230953_rtabmap_gear1/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/bag/bag_0.db3",
+          "bytes": 10440704,
+          "sha256": "14cfddbb5fe33ac0aca3dcebc05d0700cf8d9ab9f8d9092ea54b148c6eca912e"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/bag/metadata.yaml",
+          "bytes": 8056,
+          "sha256": "8dd2528a5eb5a77a631e3784cdddc6620143721dbbc0825bb1bfcab401c0cd1c"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/gear_events.csv",
+          "bytes": 27,
+          "sha256": "0e4faae3cb13d28baf5a960f8c642c0407d3e9e89faebc1d3050fa58f4e5025b"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/map.pgm",
+          "bytes": 7157,
+          "sha256": "97039463ea1e87875b2631fec3766c5d28278e32b11c3434091c33bda327f413"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/map.yaml",
+          "bytes": 140,
+          "sha256": "b1fa25d1ee2de08d60487776e6ee4294a0a604d080d8681f103fe27033503938"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/metadata.txt",
+          "bytes": 396,
+          "sha256": "f39d4239379360cfd644c146ba1059b06113c4032330ece92f01134c3d1c0f52"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/nodes.log",
+          "bytes": 25073,
+          "sha256": "c7a9ded2940a3065cea171e8ae36cd9fd9d2dbb93fd47bb318df4f74793b2a26"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/pose_graph_edges.csv",
+          "bytes": 3804,
+          "sha256": "1dd68befeda7aa959dbb1910390893e44c3231291bf6c55009fc25aa012efb1e"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/trajectory.csv",
+          "bytes": 30,
+          "sha256": "59817f59130c8931694c28126f4fea4663ca55eaf777c94b41cd1b5f0a780a1e"
+        },
+        {
+          "path": "20260723_231330_cartographer_gear2/trajectory_optimized.csv",
+          "bytes": 1913,
+          "sha256": "cbea65f90d7ee05eaac3ab3ee8f0ef8bcaa1bead16d7f5e5b126478b649ad803"
+        },
+        {
+          "path": "20260723_231526_slam_toolbox_gear1/bag/bag_0.db3",
+          "bytes": 8462336,
+          "sha256": "04f1049aa601ae4a9ad1af11b7fa3c021ddac72bc3344db35cf78e90cf3fcba8"
+        },
+        {
+          "path": "20260723_231526_slam_toolbox_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260723_231526_slam_toolbox_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260723_231526_slam_toolbox_gear1/bag/metadata.yaml",
+          "bytes": 9271,
+          "sha256": "4e9a649bd6daa55d7449d8456a730553443aaab4e0b47f323b6bccbdea4846a9"
+        },
+        {
+          "path": "20260723_231526_slam_toolbox_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260723_231526_slam_toolbox_gear1/map.pgm",
+          "bytes": 2665,
+          "sha256": "377dcbc198353ee254473a2140fa8d7c1a01af1959e5953cbdc90adf36333d6e"
+        },
+        {
+          "path": "20260723_231526_slam_toolbox_gear1/map.yaml",
+          "bytes": 153,
+          "sha256": "d662530771fa6f3b0b32b8920cfca0e7e3d2d8bd9b20aa59015566d5b8b438cc"
+        },
+        {
+          "path": "20260723_231526_slam_toolbox_gear1/metadata.txt",
+          "bytes": 380,
+          "sha256": "f44c0eb70ecbe61cc421668c99c225bbd7e341418c100daa60ba08016e9814ad"
+        },
+        {
+          "path": "20260723_231526_slam_toolbox_gear1/nodes.log",
+          "bytes": 3785,
+          "sha256": "3515ee01311622242a1209cb956f85d3fa29a67889809800c3e6d296cc3b3eae"
+        },
+        {
+          "path": "20260723_231526_slam_toolbox_gear1/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        }
+      ]
+    },
+    {
+      "dataset": "field_20260724",
+      "source_path": "field_archives/field_20260724.tar.gz",
+      "asset_name": "field_20260724.tar.gz",
+      "bytes": 52981667,
+      "sha256": "e30b93935961a8e9462b27bd6eb632e00fc39d6d367c5fe06017f41ba1e0bf7d",
+      "download_url": "https://github.com/HuangChenhao/ROS_LiDAR_SLAM/releases/download/v2.2.0-research/field_20260724.tar.gz",
+      "extract_to": "field_sessions",
+      "member_files": 223,
+      "members": [
+        {
+          "path": "20260724_121023_gmapping_gear1/bag/bag_0.db3",
+          "bytes": 180224,
+          "sha256": "252335d4c3943a3c7f5cf15b62f3bdbe242cb7d1518751912bf55020ba93f93e"
+        },
+        {
+          "path": "20260724_121023_gmapping_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_121023_gmapping_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_121023_gmapping_gear1/bag/metadata.yaml",
+          "bytes": 9254,
+          "sha256": "cfa3a8949d6005e07185bcc2a0bbf9e0c2927e764e7e57f40a4b2338c47bbcf2"
+        },
+        {
+          "path": "20260724_121023_gmapping_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_121023_gmapping_gear1/map.pgm",
+          "bytes": 640015,
+          "sha256": "340c375ed0fbc0cb2caf6e74d88c6256ea5b7e4db9a7d28d9cfc14e6f75c2f78"
+        },
+        {
+          "path": "20260724_121023_gmapping_gear1/map.yaml",
+          "bytes": 126,
+          "sha256": "005dc8979b9155d1c105b18db5ffb4b2f6075bda91d610502d0870cb25fbd63e"
+        },
+        {
+          "path": "20260724_121023_gmapping_gear1/metadata.txt",
+          "bytes": 350,
+          "sha256": "4f1ffa09046ebb8d2ce78aba0494c895a98013266472ce1656849038631cd6fe"
+        },
+        {
+          "path": "20260724_121023_gmapping_gear1/nodes.log",
+          "bytes": 5251,
+          "sha256": "756ee6fb9be22d2e83862553308268e00eddbdae72b044467e103cdbdaee27a6"
+        },
+        {
+          "path": "20260724_121023_gmapping_gear1/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/bag/bag_0.db3",
+          "bytes": 67858432,
+          "sha256": "5aab1dad6f72c401c2030c6c9543b7337ee7f9793b4e96ba330537d55f055414"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/bag/metadata.yaml",
+          "bytes": 4734,
+          "sha256": "857b257f02ca30ca885233b2443d4c03a1439ce6f174f531159d241f7ac813ef"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/map.pgm",
+          "bytes": 251595,
+          "sha256": "699e8f38861db0a0f9d1cb59c1a7bf09b71db607b7e13fee90f8727c28f90ef5"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/map.yaml",
+          "bytes": 153,
+          "sha256": "5e94c43bf3b1c17ae840a0b639b03ffc2d4496ecac9f8d5141e06d267f691886"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/metadata.txt",
+          "bytes": 398,
+          "sha256": "454fb68f48bcd1e73f2b4aa0055b5ba2922bc5e13f19ea436ad62f41aeeec7f0"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/nodes.log",
+          "bytes": 219037,
+          "sha256": "a8b69f21d0fc7262c1219a559243acfb3e9cf0e85878d7805481016ed9eadc6c"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/pose_graph_edges.csv",
+          "bytes": 22416,
+          "sha256": "3f079ddcb63fe1b4b511a0e65833f91b99c01f9d6795138eee682d0dfbb4cdb6"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/trajectory.csv",
+          "bytes": 4847,
+          "sha256": "f4223404b57805db052515a122b200c89e41256620d26986ccb743f2eec9ccb5"
+        },
+        {
+          "path": "20260724_121038_cartographer_gear1/trajectory_optimized.csv",
+          "bytes": 11220,
+          "sha256": "acfb58df398555404e73a3a1abbb27ca9d8d751b7562520081e717c7d4591ff7"
+        },
+        {
+          "path": "20260724_121422_slam_toolbox_gear1/bag/bag_0.db3",
+          "bytes": 2134016,
+          "sha256": "e5ed45bc9ed1653e250bdd953fb1415ecbdce83143d83c00a146f4f59f675118"
+        },
+        {
+          "path": "20260724_121422_slam_toolbox_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_121422_slam_toolbox_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_121422_slam_toolbox_gear1/bag/metadata.yaml",
+          "bytes": 7748,
+          "sha256": "9be97068153587c97613b7febb42323e00606e42148239aaedf108f722357673"
+        },
+        {
+          "path": "20260724_121422_slam_toolbox_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_121422_slam_toolbox_gear1/metadata.txt",
+          "bytes": 356,
+          "sha256": "f09b0fda39e2bb5b57222c033b2321fc04d4db5594367550a2660ff58af2c796"
+        },
+        {
+          "path": "20260724_121422_slam_toolbox_gear1/nodes.log",
+          "bytes": 20725,
+          "sha256": "b730d67068e02584aa12c10a638bad4889427a8703519edb1aa442240bc4864b"
+        },
+        {
+          "path": "20260724_121501_rtabmap_gear1/bag/bag_0.db3",
+          "bytes": 2129920,
+          "sha256": "6d261ce5926d7a5864a2ddde3ddea9a3b2bfdf6e6ce90638dd9fdaa2b8b0fc00"
+        },
+        {
+          "path": "20260724_121501_rtabmap_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_121501_rtabmap_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_121501_rtabmap_gear1/bag/metadata.yaml",
+          "bytes": 7748,
+          "sha256": "3b13fb26c36a95fd8b3ebb4cdbd0eb058b49a1556e85952962300bfec27cf04b"
+        },
+        {
+          "path": "20260724_121501_rtabmap_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_121501_rtabmap_gear1/metadata.txt",
+          "bytes": 355,
+          "sha256": "847c574942d4a59985fad813593951036841cbb7e9e18364c9eeb16d1b8f4330"
+        },
+        {
+          "path": "20260724_121501_rtabmap_gear1/nodes.log",
+          "bytes": 293802,
+          "sha256": "420e909630cf6b75b5985bec91859effcc067536a3bf53b46b7ccc473d16de3c"
+        },
+        {
+          "path": "20260724_121501_rtabmap_gear1/rtabmap.db",
+          "bytes": 94208,
+          "sha256": "2159f9b36dff87569083a6a284e9266cba995f4f7bc4c300f70daabdc90cd92c"
+        },
+        {
+          "path": "20260724_121526_gmapping_gear1/bag/bag_0.db3",
+          "bytes": 2174976,
+          "sha256": "680828200240f52d5e175f353a709d0562623957508994ca3d2ae621caf75c0c"
+        },
+        {
+          "path": "20260724_121526_gmapping_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_121526_gmapping_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_121526_gmapping_gear1/bag/metadata.yaml",
+          "bytes": 6837,
+          "sha256": "3492be35d1250841bac027588f8a12e40278cc6e0bed09f2ef66d06eb200b2ab"
+        },
+        {
+          "path": "20260724_121526_gmapping_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_121526_gmapping_gear1/metadata.txt",
+          "bytes": 354,
+          "sha256": "e6ecd26823ef7b939ded52ca47a28c45eb89dd910a8bc9453d0521edeabf6732"
+        },
+        {
+          "path": "20260724_121526_gmapping_gear1/nodes.log",
+          "bytes": 22824,
+          "sha256": "66e9eda3c5d63d109e8682f90e10c236b3c0217b7e89238c1ece370cf8153fc6"
+        },
+        {
+          "path": "20260724_121646_cartographer_gear1/bag/bag_0.db3",
+          "bytes": 2183168,
+          "sha256": "5ff62336f5dc1d459c218bdcfa8a948afe408b3cde304152cd1c429a9adf6eb2"
+        },
+        {
+          "path": "20260724_121646_cartographer_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "a385d5e4e563fe77464190c86b123d5e7c622526adbab359c7f75ad6862d2512"
+        },
+        {
+          "path": "20260724_121646_cartographer_gear1/bag/bag_0.db3-wal",
+          "bytes": 4136512,
+          "sha256": "8960cf1754ff418463c45e937f2aa0c05d7d0fd9255744f7dc1541f066b64448"
+        },
+        {
+          "path": "20260724_121646_cartographer_gear1/metadata.txt",
+          "bytes": 170,
+          "sha256": "f68977cd7c5baa3d845117b1ebbc62e459ddfffd00dd8e4d35ab7217706fba01"
+        },
+        {
+          "path": "20260724_121646_cartographer_gear1/nodes.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_121815_gmapping_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_121815_gmapping_gear1/metadata.txt",
+          "bytes": 322,
+          "sha256": "9012d812c244747cb31116dc0046501fbdcaf0fd7138ef3742f91f4441a4f4fe"
+        },
+        {
+          "path": "20260724_121815_gmapping_gear1/nodes.log",
+          "bytes": 1233,
+          "sha256": "96dd03578bc53dd46cce168e1f282966d49e82a6e0f0a09d5bdc87f2524cb64a"
+        },
+        {
+          "path": "20260724_121821_slam_toolbox_gear1/bag/bag_0.db3",
+          "bytes": 35667968,
+          "sha256": "e4b374b58dd370988feec3bdba735f33ef90c18014ed9a0875f253ea9362e413"
+        },
+        {
+          "path": "20260724_121821_slam_toolbox_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_121821_slam_toolbox_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_121821_slam_toolbox_gear1/bag/metadata.yaml",
+          "bytes": 5944,
+          "sha256": "8da6834e5b654fce34125bb2ee8c5d76a2d9c0771db053d61de603fc3d26188f"
+        },
+        {
+          "path": "20260724_121821_slam_toolbox_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_121821_slam_toolbox_gear1/map.pgm",
+          "bytes": 242505,
+          "sha256": "490f4e6d59b08a61b3c8465d54c097f0a4d97f3b7882a499491b867ee40318ec"
+        },
+        {
+          "path": "20260724_121821_slam_toolbox_gear1/map.yaml",
+          "bytes": 152,
+          "sha256": "51b4c1a2d3f1e8f7d5da584feb526f7b07d4eba2d98b9df0283c184dfefba026"
+        },
+        {
+          "path": "20260724_121821_slam_toolbox_gear1/metadata.txt",
+          "bytes": 382,
+          "sha256": "4ea73d4e765ed5316c67e776adb080980ca127d6283652f50bd2f530ba4bd22c"
+        },
+        {
+          "path": "20260724_121821_slam_toolbox_gear1/nodes.log",
+          "bytes": 3782,
+          "sha256": "a006ae3e2147fa62bef6ffedb07aba625536f7fd7347b3c11925ce0620b200fd"
+        },
+        {
+          "path": "20260724_121821_slam_toolbox_gear1/trajectory.csv",
+          "bytes": 4323,
+          "sha256": "86af1c0e24e8c104fce2dd231d0a6462b73a1c3f69ea31c7265204f10d2e0cc8"
+        },
+        {
+          "path": "20260724_122153_slam_toolbox_gear1/bag/bag_0.db3",
+          "bytes": 438272,
+          "sha256": "ef0f865c668323ddce16643aa4dff273f42211a2bfcd17bc458c3752ed8921c2"
+        },
+        {
+          "path": "20260724_122153_slam_toolbox_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_122153_slam_toolbox_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_122153_slam_toolbox_gear1/bag/metadata.yaml",
+          "bytes": 8339,
+          "sha256": "11544210763f081937ba3bb4f4f93c414c655823cdef9f21360a5e9ba847857a"
+        },
+        {
+          "path": "20260724_122153_slam_toolbox_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_122153_slam_toolbox_gear1/map.pgm",
+          "bytes": 43270,
+          "sha256": "fb14508f7b7699fe11323d88f52afbd773f838a4a2938b483524657c5247a0d5"
+        },
+        {
+          "path": "20260724_122153_slam_toolbox_gear1/map.yaml",
+          "bytes": 153,
+          "sha256": "6f772e4e91108fe3f3838e0fa7e6a84e661b33020010fa3c8f1343882fa47036"
+        },
+        {
+          "path": "20260724_122153_slam_toolbox_gear1/metadata.txt",
+          "bytes": 382,
+          "sha256": "5cf3fdbde2207f378ff40a40c2255687c20da56a7952f2a079ff3faef9fb6d65"
+        },
+        {
+          "path": "20260724_122153_slam_toolbox_gear1/nodes.log",
+          "bytes": 3782,
+          "sha256": "9e3c5c3d885c28377382ad77ace1e3dfd211483e3e120a518dabe1fc8a8fa0c8"
+        },
+        {
+          "path": "20260724_122153_slam_toolbox_gear1/trajectory.csv",
+          "bytes": 16,
+          "sha256": "58d26e27f78f0b8de85f24e1a3a7dd8470de66336d36b8f1382939b18a4d1ae7"
+        },
+        {
+          "path": "20260724_122225_rtabmap_gear1/bag/bag_0.db3",
+          "bytes": 12509184,
+          "sha256": "43d85e51c926096a2ad4aa7b89e343abac0afdd215ea0039ff4e7aadd86f370a"
+        },
+        {
+          "path": "20260724_122225_rtabmap_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_122225_rtabmap_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_122225_rtabmap_gear1/bag/metadata.yaml",
+          "bytes": 1442,
+          "sha256": "53c8c4d288fe688d255715b13e67e2982b07cc750d5acf15305147bdc9e214b5"
+        },
+        {
+          "path": "20260724_122225_rtabmap_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_122225_rtabmap_gear1/map.pgm",
+          "bytes": 230481,
+          "sha256": "d715f281c1bb0a9b8e23d2d9c6ae442d14405600983d0859326bc1fe602ead4a"
+        },
+        {
+          "path": "20260724_122225_rtabmap_gear1/map.yaml",
+          "bytes": 153,
+          "sha256": "273526dc3caf3402deea10a08342983113c7e2102cd8d9b3c5ce771324d86bef"
+        },
+        {
+          "path": "20260724_122225_rtabmap_gear1/metadata.txt",
+          "bytes": 381,
+          "sha256": "849475d8c08433f97312fde6cc2a76fbf67a6e5011fd2910e1cbbcc726534799"
+        },
+        {
+          "path": "20260724_122225_rtabmap_gear1/nodes.log",
+          "bytes": 145532,
+          "sha256": "b7471076c9a33ee428515f8934a54bb59c51a811e988fe7da4acf86f64f9aae7"
+        },
+        {
+          "path": "20260724_122225_rtabmap_gear1/rtabmap.db",
+          "bytes": 33927168,
+          "sha256": "fe0d908e0beaf194ef395fd5cd417ccd69934d9b47bf6b60fe663df9aaf3f569"
+        },
+        {
+          "path": "20260724_122225_rtabmap_gear1/trajectory.csv",
+          "bytes": 4146,
+          "sha256": "2a48f96aae7c875cdb7ec85381a5561a7dec97d76c7600145f797560dbf376a6"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/bag/bag_0.db3",
+          "bytes": 1298432,
+          "sha256": "17eb893d92df821cad4aa17d5836644f9eee50c6fa067780dbee3648faf70552"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/bag/metadata.yaml",
+          "bytes": 2277,
+          "sha256": "918030fb1f09f853360af60940a7c788ed77796d70d9ccc4f4c8662c13e56d35"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/gear_events.csv",
+          "bytes": 40,
+          "sha256": "49e0127470bb54b357c0e2a7d29598982dca8260652b81449157dd5a718dc9ce"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/map.pgm",
+          "bytes": 81519,
+          "sha256": "b2fdf214749fee8e48a7ecfae8f20d4001b7d0d75bdbe7d9333bfa19b058a3bb"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/map.yaml",
+          "bytes": 125,
+          "sha256": "1ecb6c2a0a96fdeac250a9468f883205b0a0761e8a2209b827b998c82e5d87b2"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/metadata.txt",
+          "bytes": 424,
+          "sha256": "c9874eae32d547920f769c75790ccf44426836eda039315fa8e410f108f64ad9"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/nodes.log",
+          "bytes": 9667,
+          "sha256": "2c511ef586596ad225bf10f691094e114bcdbc252b732dec4ffef5dd970a1d74"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/pose_graph_edges.csv",
+          "bytes": 778,
+          "sha256": "5249500b457553897e1124a175ddb9a51e9e4939b6bf7637b955cb22b8835b93"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/trajectory.csv",
+          "bytes": 44,
+          "sha256": "e2eadbb676bbc9fc1ef4207cd708a7f6f3abda0b8fb4b957aee60247ba2cce3b"
+        },
+        {
+          "path": "20260724_122539_cartographer_gear2/trajectory_optimized.csv",
+          "bytes": 400,
+          "sha256": "9048d04692bee8dce37243c5f5b48b3171087d1ac3155006da9e827b424dc656"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/bag/bag_0.db3",
+          "bytes": 1081344,
+          "sha256": "f1e94bb0cd4614d75eedcda2c3f237485dc5e5d597e64be1c7d443e9a30b5c69"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/bag/metadata.yaml",
+          "bytes": 2277,
+          "sha256": "0d85525f0c4b35ef343f908a70384d36286f488c1814780d5453bba90df290dc"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/gear_events.csv",
+          "bytes": 39,
+          "sha256": "3aeca7b14063b804e59605cfa0ba4b987d10ad0688e647a0ba921e219bc1e759"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/map.pgm",
+          "bytes": 61923,
+          "sha256": "a1df9b451409b5c613a80227f1f22037085e37f42384d71adb8bab63bf408210"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/map.yaml",
+          "bytes": 139,
+          "sha256": "9e0357f210cfb206031a35b258a146da1ffe19e459ce838e1ca3e8b8a2010fe8"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/metadata.txt",
+          "bytes": 423,
+          "sha256": "e52308c19fefe298e2ded64674dc918f9817a48bc37c6988d69101e5487f0c20"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/nodes.log",
+          "bytes": 9540,
+          "sha256": "af03eccf6a2c4a1143bfe53f3667d5d030cfe44331abb096098d31e1616c9b54"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/pose_graph_edges.csv",
+          "bytes": 643,
+          "sha256": "b1b5f500f6497f972200f76349dda9a9e15613bbe997f5c120ac1da6dd6b115a"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/trajectory.csv",
+          "bytes": 29,
+          "sha256": "ba393cfb53bfd984362f3290018489812b1c33ca33d86f66c6716087509ab331"
+        },
+        {
+          "path": "20260724_122613_cartographer_gear1/trajectory_optimized.csv",
+          "bytes": 332,
+          "sha256": "a387bf463901f12939793d175ca430f249f7521c2285d2a0dc60e17a0e338d29"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/bag/bag_0.db3",
+          "bytes": 48803840,
+          "sha256": "c76553668cb4e5f013c65994cdbab0d55400633db9cf27b209c1543af1df0189"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/bag/metadata.yaml",
+          "bytes": 4359,
+          "sha256": "51b49efb21be0ac4e8b81504fde06777ca4a29d6108fc1c7f62bc2fefcd95401"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/gear_events.csv",
+          "bytes": 27,
+          "sha256": "0e4faae3cb13d28baf5a960f8c642c0407d3e9e89faebc1d3050fa58f4e5025b"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/map.pgm",
+          "bytes": 267117,
+          "sha256": "a50a7870cca799e2bfdbd77dd2c6b12c94541375a67a5394ec8f2f1ba33b0624"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/map.yaml",
+          "bytes": 153,
+          "sha256": "77fa9085443412e07e9ce543d6bb33f189f98fb5f271f5c0b89711bfffa7f078"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/metadata.txt",
+          "bytes": 398,
+          "sha256": "32c97da4237672a352b2259d9b650a1f1c10700e3439e4d3eb1067e3411b063c"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/nodes.log",
+          "bytes": 182016,
+          "sha256": "7d229518a7024d835ceccb302b6c4a156426a62c156b5997c792aae775217f43"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/pose_graph_edges.csv",
+          "bytes": 21573,
+          "sha256": "42e2996b94a251c500420aa18401248687c98555a25c74efb2975791048cbc36"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/trajectory.csv",
+          "bytes": 3267,
+          "sha256": "fd47e6f5d3c6c97ed7d84c399670ed9cbb9000663cf0751bf59b1b6b1205b666"
+        },
+        {
+          "path": "20260724_122632_cartographer_gear2/trajectory_optimized.csv",
+          "bytes": 10629,
+          "sha256": "7cececbae5c5aa31f0ddb946017c874757d224e59f46b356e9924f57148e300e"
+        },
+        {
+          "path": "20260724_122933_gmapping_gear2/bag/bag_0.db3",
+          "bytes": 65536,
+          "sha256": "db99ba0b562d2e25c94af8ab435eb0030498a9be9dec472a6d0092a8b24f1f06"
+        },
+        {
+          "path": "20260724_122933_gmapping_gear2/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_122933_gmapping_gear2/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_122933_gmapping_gear2/bag/metadata.yaml",
+          "bytes": 3504,
+          "sha256": "78983715026d3e1ca633b42ac0115cf2c5833f24752bb5b3489683e56e313022"
+        },
+        {
+          "path": "20260724_122933_gmapping_gear2/gear_events.csv",
+          "bytes": 27,
+          "sha256": "0e4faae3cb13d28baf5a960f8c642c0407d3e9e89faebc1d3050fa58f4e5025b"
+        },
+        {
+          "path": "20260724_122933_gmapping_gear2/metadata.txt",
+          "bytes": 322,
+          "sha256": "08cb0c0cbeaba124d7691ce0a6105e6cc474d296ffc5b6bca1a4f8943fa87639"
+        },
+        {
+          "path": "20260724_122933_gmapping_gear2/nodes.log",
+          "bytes": 2961,
+          "sha256": "6adb07d0b1ab952b8c6caa75c1dcbd6a18d46eb26e0c25c462ab102f0d2a7fad"
+        },
+        {
+          "path": "20260724_122940_gmapping_gear1/bag/bag_0.db3",
+          "bytes": 491520,
+          "sha256": "743beb473392ed6b507f6d68f515ed3277aacd2a8106784fbf1fd536419c9b36"
+        },
+        {
+          "path": "20260724_122940_gmapping_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_122940_gmapping_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_122940_gmapping_gear1/bag/metadata.yaml",
+          "bytes": 3511,
+          "sha256": "f4e3f60d773a4aa1e1d9904d75dfd57399f1be4517a481509d49ece857818c14"
+        },
+        {
+          "path": "20260724_122940_gmapping_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_122940_gmapping_gear1/metadata.txt",
+          "bytes": 322,
+          "sha256": "6bc486d6633161682fa4ffbf8ea54da46e9a7ef1170cac1b9dc6f7920662fed0"
+        },
+        {
+          "path": "20260724_122940_gmapping_gear1/nodes.log",
+          "bytes": 8889,
+          "sha256": "d3ca4c9dd2b84863e85dc08822946635ecbfd530c6dfb5371a14dff0c25f7574"
+        },
+        {
+          "path": "20260724_122957_gmapping_gear1/bag/bag_0.db3",
+          "bytes": 1327104,
+          "sha256": "1e4cac3e643a58e805beb36a58d322a4c42b56d38fa8145b604d9463fde4dce3"
+        },
+        {
+          "path": "20260724_122957_gmapping_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_122957_gmapping_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_122957_gmapping_gear1/bag/metadata.yaml",
+          "bytes": 3518,
+          "sha256": "744d90291ba2eae07ed6bb0d7d0163bd2c0aef77654bd32f8eeb5d87a217b8e1"
+        },
+        {
+          "path": "20260724_122957_gmapping_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_122957_gmapping_gear1/metadata.txt",
+          "bytes": 354,
+          "sha256": "445695bbf00af7a6a5c7988abf6985d407bbe9e1e8995900bddf165edd3f858f"
+        },
+        {
+          "path": "20260724_122957_gmapping_gear1/nodes.log",
+          "bytes": 21993,
+          "sha256": "beaf0cded013123992eef1a822cfd6f12232a39c7cd6d7f87cd814adf1a19382"
+        },
+        {
+          "path": "20260724_123109_gmapping_gear2/bag/bag_0.db3",
+          "bytes": 1024000,
+          "sha256": "b580ac2154d2b958be7040052eb6065d718bfa30c76aafcd2fd37ce3a4a9a7f5"
+        },
+        {
+          "path": "20260724_123109_gmapping_gear2/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_123109_gmapping_gear2/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_123109_gmapping_gear2/bag/metadata.yaml",
+          "bytes": 3517,
+          "sha256": "d46cd64ce7b0a9f7b73aae34ea6e7101bdc37cbc7ea0e835c028f34308c14c11"
+        },
+        {
+          "path": "20260724_123109_gmapping_gear2/gear_events.csv",
+          "bytes": 53,
+          "sha256": "4aa5c5514bf2a2b70a0cd0af59af7123b7ed470e016308414f45923b806f81ae"
+        },
+        {
+          "path": "20260724_123109_gmapping_gear2/metadata.txt",
+          "bytes": 374,
+          "sha256": "ee46a5744aa5f1235e3ff3a31fb9e3870b1a05db8536693b391e87c8c9efa67a"
+        },
+        {
+          "path": "20260724_123109_gmapping_gear2/nodes.log",
+          "bytes": 17313,
+          "sha256": "2d2f4196253e93eb50cafa1c7e2aba3c5dadcc783296cc9c45fa6c6b6b953290"
+        },
+        {
+          "path": "20260724_123243_gmapping_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_123243_gmapping_gear1/metadata.txt",
+          "bytes": 322,
+          "sha256": "a119a9114180196e07eb970f1d07d850ec46df20d60c95acc73bac467f0b2ece"
+        },
+        {
+          "path": "20260724_123243_gmapping_gear1/nodes.log",
+          "bytes": 1233,
+          "sha256": "b6d5366de57cc9ccb6b3280b6fea2efe03a22d66808442e4bba91f900580458a"
+        },
+        {
+          "path": "20260724_123255_gmapping_gear1/bag/bag_0.db3",
+          "bytes": 16384,
+          "sha256": "711d879f500d23a33c7e40d018b21fe4053aae26abe0d0949af65e02d567bb38"
+        },
+        {
+          "path": "20260724_123255_gmapping_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_123255_gmapping_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_123255_gmapping_gear1/bag/metadata.yaml",
+          "bytes": 310,
+          "sha256": "6b1e02e2aab41f734d1a59f1f6c8dfbcbf94ac529ca81fb05f0b30b563533baa"
+        },
+        {
+          "path": "20260724_123255_gmapping_gear1/gear_events.csv",
+          "bytes": 40,
+          "sha256": "c489410b43a51e6bd033ad377532afcf5fe370ec59fd5372dfb57940a84d747e"
+        },
+        {
+          "path": "20260724_123255_gmapping_gear1/metadata.txt",
+          "bytes": 348,
+          "sha256": "e2160cd8ae78e92d396751c142bda210afaf52e121c00ea2cef8044cc28c4b30"
+        },
+        {
+          "path": "20260724_123255_gmapping_gear1/nodes.log",
+          "bytes": 2807,
+          "sha256": "5ea977a1f1ca8518db9afec35bb8219e7bc620e1074cc53bbe9228963f75e6b3"
+        },
+        {
+          "path": "20260724_123303_gmapping_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_123303_gmapping_gear1/metadata.txt",
+          "bytes": 322,
+          "sha256": "560af6cb7c782f48a648c4539be8ab125da5624bfd3880e94fdd5ee70830ac50"
+        },
+        {
+          "path": "20260724_123303_gmapping_gear1/nodes.log",
+          "bytes": 1093,
+          "sha256": "0ab8a6dbb4ca543c6d72738eac544c2849f2851c5e7f7e513c8dfb6efe8d663e"
+        },
+        {
+          "path": "20260724_123310_gmapping_gear1/bag/bag_0.db3",
+          "bytes": 20942848,
+          "sha256": "a0c4ee2c60191a5c313990ddbc218dd793d7e5d968a25b72b7cbd4dcbb3df99c"
+        },
+        {
+          "path": "20260724_123310_gmapping_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_123310_gmapping_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_123310_gmapping_gear1/bag/metadata.yaml",
+          "bytes": 1442,
+          "sha256": "ebe282545398f63759ebf77e95fa3bc8acfc3aa5eb008549ef4edda3da55fb5a"
+        },
+        {
+          "path": "20260724_123310_gmapping_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_123310_gmapping_gear1/map.pgm",
+          "bytes": 819216,
+          "sha256": "a0298758c28b212bea238e2ff602d4dd8f489961d9c5af98262159905e07b5e6"
+        },
+        {
+          "path": "20260724_123310_gmapping_gear1/map.yaml",
+          "bytes": 126,
+          "sha256": "005dc8979b9155d1c105b18db5ffb4b2f6075bda91d610502d0870cb25fbd63e"
+        },
+        {
+          "path": "20260724_123310_gmapping_gear1/metadata.txt",
+          "bytes": 351,
+          "sha256": "fc3c69eba0563be4f33434027f31c2029bc10560a9122efbba761ccf734bc8d5"
+        },
+        {
+          "path": "20260724_123310_gmapping_gear1/nodes.log",
+          "bytes": 63315,
+          "sha256": "1f957c218f792d58972e7e51c6945910a34f31dde7d2627f8f4a8f85b5a21c08"
+        },
+        {
+          "path": "20260724_123310_gmapping_gear1/trajectory.csv",
+          "bytes": 7467,
+          "sha256": "6428a5cf39be6165a0675e9e778de54fa3d8e317233e072ed24ccc1426256c79"
+        },
+        {
+          "path": "20260724_123829_gmapping_gear1/bag/bag_0.db3",
+          "bytes": 1335296,
+          "sha256": "70473c46bde28427ee34a55bddda56a9431bdf5f53d7d1afbd8549da593b456b"
+        },
+        {
+          "path": "20260724_123829_gmapping_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_123829_gmapping_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_123829_gmapping_gear1/bag/metadata.yaml",
+          "bytes": 1438,
+          "sha256": "8bf753a5d3562a8ec4e3511c6adfc644663218a293ba73164bb0e42b8928e1b5"
+        },
+        {
+          "path": "20260724_123829_gmapping_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_123829_gmapping_gear1/map.pgm",
+          "bytes": 1126416,
+          "sha256": "ee1405e86ea1b39d658c7e5ddda8ac3e440e7e5655b713fcd6a5a84cfd1757e1"
+        },
+        {
+          "path": "20260724_123829_gmapping_gear1/map.yaml",
+          "bytes": 126,
+          "sha256": "005dc8979b9155d1c105b18db5ffb4b2f6075bda91d610502d0870cb25fbd63e"
+        },
+        {
+          "path": "20260724_123829_gmapping_gear1/metadata.txt",
+          "bytes": 352,
+          "sha256": "db816c10d80fcd12d17d9c1af7cb3e09e7b7b045faa3a72164de16caa36fbcd6"
+        },
+        {
+          "path": "20260724_123829_gmapping_gear1/nodes.log",
+          "bytes": 7259,
+          "sha256": "79a4f16ea0654892040e586b1d8f23077625c18d9c5ab4202b3d1c05fd22feb1"
+        },
+        {
+          "path": "20260724_123829_gmapping_gear1/trajectory.csv",
+          "bytes": 171,
+          "sha256": "86e2615a75107a106965c6ac4eecf70188ecfce376b8a5477b0d58a1282e9d51"
+        },
+        {
+          "path": "20260724_123856_gmapping_gear1/bag/bag_0.db3",
+          "bytes": 688128,
+          "sha256": "9373dbde155b8eb167a7dde6b95743877312f7a69dc2589aa39d936441c04f09"
+        },
+        {
+          "path": "20260724_123856_gmapping_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_123856_gmapping_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_123856_gmapping_gear1/bag/metadata.yaml",
+          "bytes": 1436,
+          "sha256": "1e9dd222e595e2d68518a057675ceee8a53ce3d9571ee8e42c8a560d12100854"
+        },
+        {
+          "path": "20260724_123856_gmapping_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_123856_gmapping_gear1/map.pgm",
+          "bytes": 1152016,
+          "sha256": "f84f7da890e18606141a042bfa742190ddb8052da45e5be3460fa7bb67b2f735"
+        },
+        {
+          "path": "20260724_123856_gmapping_gear1/map.yaml",
+          "bytes": 126,
+          "sha256": "005dc8979b9155d1c105b18db5ffb4b2f6075bda91d610502d0870cb25fbd63e"
+        },
+        {
+          "path": "20260724_123856_gmapping_gear1/metadata.txt",
+          "bytes": 351,
+          "sha256": "427de825a9f23e49d2b21288261d5525cf551956c41fe07a186bda0330c3cc48"
+        },
+        {
+          "path": "20260724_123856_gmapping_gear1/nodes.log",
+          "bytes": 5331,
+          "sha256": "1c6aaf1ed901347ed8d014640993c3b3023ae4f1e9ce145d5e18e8b629c5509a"
+        },
+        {
+          "path": "20260724_123856_gmapping_gear1/trajectory.csv",
+          "bytes": 88,
+          "sha256": "f913c80b67cf23e3522302411da9a954a786b77646cc67a4147bb6e2ac0b3db3"
+        },
+        {
+          "path": "20260724_123916_cartographer_gear1/bag/bag_0.db3",
+          "bytes": 1835008,
+          "sha256": "57b4e85c6e36a2354f7e36f62a2b0d38bf975e52a994401c1ae73379ffcace7d"
+        },
+        {
+          "path": "20260724_123916_cartographer_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_123916_cartographer_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_123916_cartographer_gear1/bag/metadata.yaml",
+          "bytes": 2279,
+          "sha256": "cfb47f5d44d5da542e31c3e09406fbb2bed14e79deacca32c55a43747084c7c3"
+        },
+        {
+          "path": "20260724_123916_cartographer_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_123916_cartographer_gear1/metadata.txt",
+          "bytes": 372,
+          "sha256": "db178f80f610a6c27ebeb51e0335ff8a68658d2aedf5c5d577bf24518e399402"
+        },
+        {
+          "path": "20260724_123916_cartographer_gear1/nodes.log",
+          "bytes": 71112,
+          "sha256": "f1b17e010543d2c88cb9727c50300a34eb728a02e55515a7651912f1205e6357"
+        },
+        {
+          "path": "20260724_123916_cartographer_gear1/pose_graph_edges.csv",
+          "bytes": 1661,
+          "sha256": "c6e98eabc548cae2e559166a71298e962968532facba1fda3ee12d27d5732db9"
+        },
+        {
+          "path": "20260724_123916_cartographer_gear1/trajectory.csv",
+          "bytes": 286,
+          "sha256": "e06c680ca9e5012d688b5abddcae7f94b865c143a6e2204f90a6a4341007ddfd"
+        },
+        {
+          "path": "20260724_123916_cartographer_gear1/trajectory_optimized.csv",
+          "bytes": 841,
+          "sha256": "5e41569f2f26f479e411789e3fcfb25f469ed676e29ce3e3a639204ca655f31f"
+        },
+        {
+          "path": "20260724_123958_cartographer_gear1/bag/bag_0.db3",
+          "bytes": 1961984,
+          "sha256": "c0116535c28051bc7af1962a8a5a4364341a7bb781dd2aba87f7118e0e05784e"
+        },
+        {
+          "path": "20260724_123958_cartographer_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_123958_cartographer_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_123958_cartographer_gear1/bag/metadata.yaml",
+          "bytes": 2279,
+          "sha256": "c26840bdbbb13aa5f64ef1a0dad805d73de83a146fe02a8cc68aa1fbdee7aa80"
+        },
+        {
+          "path": "20260724_123958_cartographer_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260724_123958_cartographer_gear1/metadata.txt",
+          "bytes": 356,
+          "sha256": "d9bd0a23cf30cbc8b43a58669931e875a9eda91fc7bc81bf9931b7257d10a289"
+        },
+        {
+          "path": "20260724_123958_cartographer_gear1/nodes.log",
+          "bytes": 10887,
+          "sha256": "8f578b840a9f48e7958df19ab30a15a1551ef98f93bea5162e479c32d63ea88a"
+        },
+        {
+          "path": "20260724_123958_cartographer_gear1/trajectory.csv",
+          "bytes": 372,
+          "sha256": "5f19417c1bb5c433db8d6ea44ba13a4dfd4126df62f6b4314f30bf0c64238159"
+        },
+        {
+          "path": "20260724_124033_cartographer_gear2/bag/bag_0.db3",
+          "bytes": 204800,
+          "sha256": "79ce320d34e6beb604eeb4ccfe5d94a1c280104057292128007444cc66384056"
+        },
+        {
+          "path": "20260724_124033_cartographer_gear2/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_124033_cartographer_gear2/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_124033_cartographer_gear2/bag/metadata.yaml",
+          "bytes": 1934,
+          "sha256": "eb172a64d4cd11f1cb546e9773c5cf8baf4a5b084fb5399f6797513184a4ee1d"
+        },
+        {
+          "path": "20260724_124033_cartographer_gear2/gear_events.csv",
+          "bytes": 39,
+          "sha256": "7b7bb3a548e9e87431ebff00a9782e73c25ed80196f06ceb24ecfc6374cedee1"
+        },
+        {
+          "path": "20260724_124033_cartographer_gear2/metadata.txt",
+          "bytes": 379,
+          "sha256": "9e0b86f29269f0a0d27540c70b7f117f1e3f2557de355a6be74d0883d89a74a7"
+        },
+        {
+          "path": "20260724_124033_cartographer_gear2/nodes.log",
+          "bytes": 8830,
+          "sha256": "5ed61172d9b898b83b14b23622f9e563fae8391752dc5d84a8f5452f0c9970aa"
+        },
+        {
+          "path": "20260724_124113_cartographer_gear1/bag/bag_0.db3",
+          "bytes": 1507328,
+          "sha256": "8b64c9bc58526357fe5c0614a25fd4cc23e79aba30edd6b24c7a4a0aa876475c"
+        },
+        {
+          "path": "20260724_124113_cartographer_gear1/bag/bag_0.db3-shm",
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        {
+          "path": "20260724_124113_cartographer_gear1/bag/bag_0.db3-wal",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "20260724_124113_cartographer_gear1/bag/metadata.yaml",
+          "bytes": 2278,
+          "sha256": "c28a2a67368294a4c8b3bf06d578bf59c528e5bb919e05c9f6f567db8649e265"
+        },
+        {
+          "path": "20260724_124113_cartographer_gear1/gear_events.csv",
+          "bytes": 52,
+          "sha256": "e454a48c4d1856c33a4a4daccddf5d925358b310d1778be6e18e641b01029581"
+        },
+        {
+          "path": "20260724_124113_cartographer_gear1/metadata.txt",
+          "bytes": 405,
+          "sha256": "401824d4f7b8b423661d1821263c4dadac2ebb666c67f66a5eb7223fb8df6c3e"
+        },
+        {
+          "path": "20260724_124113_cartographer_gear1/nodes.log",
+          "bytes": 11377,
+          "sha256": "ca82703931276c1cf96af0425e6f09bea395e9b82274c79c73c98f96bc8789db"
+        },
+        {
+          "path": "20260724_124113_cartographer_gear1/trajectory.csv",
+          "bytes": 100,
+          "sha256": "9370711c60c34c33d242ce1907cf0123d5bf28380910ff9d1b31d78fa0bf3223"
+        }
+      ]
+    },
+    {
+      "dataset": "field_20260915",
+      "source_path": "field_archives/field_20260915.tar.gz",
+      "asset_name": "field_20260915.tar.gz",
+      "bytes": 6026203,
+      "sha256": "86ee2b73eb3186f5d9e0c782004a02e2fd82a3a8eef6f754fcbbedc5a1ec4c9c",
+      "download_url": "https://github.com/HuangChenhao/ROS_LiDAR_SLAM/releases/download/v2.2.0-research/field_20260915.tar.gz",
+      "extract_to": "field_sessions",
+      "member_files": 11,
+      "members": [
+        {
+          "path": "20260915_220012_rtabmap_rgbd_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260915_220012_rtabmap_rgbd_gear1/metadata.txt",
+          "bytes": 370,
+          "sha256": "0d48c5d868c69d976fc564a2d7d096e6da35ba4f015862eee7aaed4ca5b6ff1f"
+        },
+        {
+          "path": "20260915_220012_rtabmap_rgbd_gear1/nodes.log",
+          "bytes": 10036,
+          "sha256": "a60d18f654e56a9bd75d5e22e311ecee0b984453141b4b360c7f77faf7c88670"
+        },
+        {
+          "path": "20260915_220126_rtabmap_rgbd_gear1/bag/bag_0.db3",
+          "bytes": 41582592,
+          "sha256": "61068e2193a7d0f4ed3e1175f64724303a950a35a4f8f407207e844405bd7748"
+        },
+        {
+          "path": "20260915_220126_rtabmap_rgbd_gear1/bag/metadata.yaml",
+          "bytes": 8156,
+          "sha256": "af65512b9c14837325949c93d8f960087584ac6b383521305b39a2abd0a260c9"
+        },
+        {
+          "path": "20260915_220126_rtabmap_rgbd_gear1/gear_events.csv",
+          "bytes": 27,
+          "sha256": "517770d598908f396f7915412f1e628c533f34674da90179e4460006ac6047f0"
+        },
+        {
+          "path": "20260915_220126_rtabmap_rgbd_gear1/map.pgm",
+          "bytes": 47985,
+          "sha256": "f25ea7a59d4ffed16727a27719b22d0b2edaa8d6f70e0eace3a108bbdf2a0839"
+        },
+        {
+          "path": "20260915_220126_rtabmap_rgbd_gear1/map.yaml",
+          "bytes": 152,
+          "sha256": "8c3a5455604777f7e31e0bdbba2debc670d79759dc4eebf5f3c958849ebcaccb"
+        },
+        {
+          "path": "20260915_220126_rtabmap_rgbd_gear1/metadata.txt",
+          "bytes": 399,
+          "sha256": "382b8e3720c1927e5d261bcba3cfc6e6fdf8a8a1cb07d39e520adb2cf4eba4d9"
+        },
+        {
+          "path": "20260915_220126_rtabmap_rgbd_gear1/nodes.log",
+          "bytes": 775900,
+          "sha256": "c950e7248dad1653138b2d1d97056846895213ecba1e128031d0a5deb928c2a1"
+        },
+        {
+          "path": "20260915_220126_rtabmap_rgbd_gear1/trajectory.csv",
+          "bytes": 16,
+          "sha256": "5ff216c0edea66f0168dbd57eeb922aa2b03552300e3f2b233bf9eedf4aa0255"
+        }
+      ]
+    }
+  ]
+}

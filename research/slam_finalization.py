@@ -18,6 +18,7 @@ class SessionFinalizer:
         self.client = None
         self.future = None
         self.done = False
+        self.status = None
         self.timer = None
         if algorithm == 'cartographer':
             from cartographer_ros_msgs.srv import FinishTrajectory, WriteState
@@ -95,6 +96,7 @@ class SessionFinalizer:
         if self.done:
             return
         self.done = True
+        self.status = status
         if self.jobs:
             self.results.extend({'service': job[1], 'status': status} for job in self.jobs)
             self.jobs.clear()

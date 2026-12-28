@@ -73,7 +73,7 @@ def main():
     records = list(heapq.merge(*streams, key=lambda row: row[0]))
     if not records:
         parser.error('No input messages')
-    missing = {'/scan', '/odom', '/tf', '/tf_static'} - set(types)
+    missing = {'/scan', '/odom', '/tf', '/tf_static'} - {topic for _, topic, _ in records}
     if missing:
         parser.error('Bag lacks required inputs: ' + ', '.join(sorted(missing)))
     t0 = records[0][0]
@@ -95,6 +95,8 @@ def main():
         maps[:] = [msg]
         stats['map_messages'] += 1
     def on_path(msg):
+        if stats.get('pose_graph_messages', 0):
+            return
         paths[:] = [(p.pose.position.x, p.pose.position.y) for p in msg.poses]
     def on_tf(msg):
         for t in msg.transforms:
@@ -107,6 +109,22 @@ def main():
     stats = {'algorithm': args.algorithm, 'bag': args.bag, 'config': args.config,
              'domain': os.environ['ROS_DOMAIN_ID'], 'rate': args.rate,
              'duration_s': (records[-1][0]-t0)/1e9, 'published': {}, 'map_messages': 0}
+    if args.algorithm == 'rtabmap':
+        from rtabmap_msgs.msg import MapGraph
+        from slam_supervisor import rtabmap_graph_geometry
+
+        def on_graph(msg):
+            geometry = rtabmap_graph_geometry(msg)
+            if geometry is None:
+                return
+            poses, edges = geometry
+            paths[:] = poses
+            stats['pose_graph_messages'] += 1
+            stats['pose_graph_edges'] = len(edges)
+
+        stats.update(pose_graph_messages=0, pose_graph_edges=0)
+        node.create_subscription(MapGraph, '/mapGraph', on_graph, 1)
+        node.create_subscription(MapGraph, '/rtabmap/mapGraph', on_graph, 1)
     def clock(ns):
         msg = Clock()
         msg.clock.sec, msg.clock.nanosec = divmod(int(ns), 10**9)
@@ -141,7 +159,7 @@ def main():
         command = ['ros2', 'run', 'cartographer_ros', 'cartographer_node',
                    '-configuration_directory', str(config.parent), '-configuration_basename', config.name,
                    '--ros-args', '-p', 'use_sim_time:=true', '-r', 'imu:=/imu/data', '-r', 'odom:=/odom']
-        extra = ['ros2', 'run', 'cartographer_ros', 'cartographer_occupancy_grid_node',
+        extra = ['ros2', 'run', 'cartographer_ros', 'occupancy_grid_node',
                  '-resolution', '0.05', '-publish_period_sec', '1.0'] + rosargs
     log = open(out/'nodes.log', 'w')
     processes = []
@@ -157,8 +175,8 @@ def main():
             target = start + (timestamp-t0)/1e9/args.rate
             while time.monotonic() < target:
                 rclpy.spin_once(node, timeout_sec=min(0.01, max(0, target-time.monotonic())))
-            if processes[0].poll() is not None:
-                raise RuntimeError('SLAM exited during replay')
+            if any(proc.poll() is not None for proc in processes):
+                raise RuntimeError('SLAM or occupancy grid exited during replay; see nodes.log')
             clock(timestamp)
             msg = deserialize_message(data, classes[topic])
             if topic in ('/tf', '/tf_static'):

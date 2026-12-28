@@ -1,5 +1,7 @@
 # 原始实验数据与恢复
 
+> 本页保留 v2.1 阶段的历史说明。文中的 9 个会话均已收录在后续 82 个会话的报告中。 [English report](../README.md) · [中文报告](../README.zh-CN.md) · [实车会话索引](zh/SESSIONS.md) · [下载与校验](zh/DOWNLOAD.md) · [版本与问题](zh/HISTORY.md)
+
 原始数据发布于 [v2.1.0-research Release](https://github.com/HuangChenhao/ROS_LiDAR_SLAM/releases/tag/v2.1.0-research)。仓库中的预览、CSV 和日志便于浏览，Release 附件保留原始传输归档字节，以便重新核对与回放。
 
 ## 1. 下载内容

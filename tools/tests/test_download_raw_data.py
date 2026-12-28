@@ -32,6 +32,15 @@ class RestoreTests(unittest.TestCase):
                 stream.addfile(member, io.BytesIO(value))
         return [{'path': name, 'bytes': len(value), 'sha256': hashlib.sha256(value).hexdigest()}]
 
+    def test_field_and_legacy_scopes_are_separate(self):
+        field = module.select_archives('field')
+        self.assertEqual(len(module.select_archives('all')), 3)
+        self.assertEqual(len(module.select_archives('field_20260724')), 1)
+        self.assertEqual(len({m['path'].split('/')[0] for a in field for m in a['members']}), 82)
+        self.assertEqual(sum(m['path'].endswith('.db3') for a in field for m in a['members']), 73)
+        with self.assertRaises(ValueError):
+            module.select_archives('field_unknown')
+
     def test_identical_restoration_is_idempotent(self):
         members = self.make_archive()
         destination = self.root / 'restored'

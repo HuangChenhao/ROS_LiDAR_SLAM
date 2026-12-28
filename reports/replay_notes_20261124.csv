@@ -1,0 +1,9 @@
+record_source,source_session,input_window,backend,configuration,scan_messages,odom_messages,map_width,map_height,map_messages,filter_drop_logs,g2o_warning_logs,type2_rows,type2_distinct_pairs,known_cells,child_cpu_s
+field_notes_20261124,20260724_121038_cartographer_gear1,first_35s,gmapping,reported_default,261,350,800,800,24,1,0,,,,
+field_notes_20261124,20260724_121038_cartographer_gear1,first_35s,cartographer,reported_default,261,350,273,392,42,0,0,,,,
+field_notes_20261124,20260724_121038_cartographer_gear1,first_35s,slam_toolbox,reported_default,261,350,150,378,43,9,0,,,,
+field_notes_20261124,20260724_121038_cartographer_gear1,first_35s,rtabmap,reported_default,261,350,340,425,44,0,44,0,0,,
+field_notes_20261124,20260724_121038_cartographer_gear1,first_35s,rtabmap,optimize_from_graph_end_false,261,350,,,,,45,0,0,,
+field_notes_20261124,20260724_121038_cartographer_gear1,full,rtabmap,g2o,1510,2009,,,,,353,148,74,47005,75.0
+field_notes_20261124,20260724_121038_cartographer_gear1,full,rtabmap,toro,1510,2009,,,,,0,4,2,14672,80.9
+field_notes_20261124,20260724_121038_cartographer_gear1,full,rtabmap,g2o_without_multi_scan_matching,1510,2009,,,,,354,148,74,26641,75.3

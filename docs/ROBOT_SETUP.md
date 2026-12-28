@@ -1,5 +1,7 @@
 # 机器人部署与操作说明
 
+> 本页保留当时的实现、问题与现场记录。 [English report](../README.md) · [中文报告](../README.zh-CN.md) · [实车会话索引](zh/SESSIONS.md) · [下载与校验](zh/DOWNLOAD.md) · [版本与问题](zh/HISTORY.md)
+
 本页整理原项目 README 中的运行入口。项目成果、实验结果与验证范围见[展示首页](../README.md)和[实验盘点](EXPERIMENTS.md)。
 
 ## 1. 平台与运行环境

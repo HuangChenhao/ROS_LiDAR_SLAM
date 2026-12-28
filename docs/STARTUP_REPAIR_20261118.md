@@ -1,5 +1,7 @@
 # 2026-11-18 ROS2 启动修复与静态验证
 
+> 本页保留当时的实现、问题与现场记录。 [English report](../README.md) · [中文报告](../README.zh-CN.md) · [实车会话索引](zh/SESSIONS.md) · [下载与校验](zh/DOWNLOAD.md) · [版本与问题](zh/HISTORY.md)
+
 关联问题：[SLAM-025](ISSUES_AND_FIXES.md#slam-025开机服务-203exec启动脚本没有执行权限)。本记录描述用户批准后的在线修复；不修改已发布的 v2.1.0-research 标签或附件。
 
 ## 问题与直接证据

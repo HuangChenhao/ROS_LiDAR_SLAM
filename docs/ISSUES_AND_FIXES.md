@@ -1,5 +1,7 @@
 # 问题、处理与验证台账
 
+> 本页保留当时的实现、问题与现场记录。 [English report](../README.md) · [中文报告](../README.zh-CN.md) · [实车会话索引](zh/SESSIONS.md) · [下载与校验](zh/DOWNLOAD.md) · [版本与问题](zh/HISTORY.md)
+
 更新日期：2026-11-18。本文补充历史笔记，保留问题如何被发现、判断如何变化及验证还缺什么。`已实现`、`静止验证`、`历史记录`和`待验证`分别描述实现与证据状态，不统一写成“全部修复”。
 
 关联入口：[版本演进](VERSION_HISTORY.md) · [更新日志](../CHANGELOG.md) · [逐次实验](EXPERIMENTS.md) · [原始数据](DATASET.md)。

@@ -21,3 +21,4 @@ requirements*.txt text eol=lf
 # Preserve damaged historical metadata exactly as collected.
 scan_archives/**/metadata.txt -text
 scan_archives/**/nodes.log -text
+reports/SHA256SUMS*.txt text eol=lf

@@ -1,10 +1,21 @@
-# 更新日志
+# Release notes · 更新日志
+
+[English history and issue guide](docs/HISTORY.md) · [中文版本与故障实录](docs/zh/HISTORY.md) · [All releases](https://github.com/HuangChenhao/ROS_LiDAR_SLAM/releases)
+
+## v2.2.0-research · 2026-12-28
+
+The [field report](README.md) now covers 82 session directories across eight dates, including all nine sessions from v2.1. Four verified packages preserve all 73 ROS 2 bags. The [download guide](docs/DOWNLOAD.md) describes the redacted logs and the indoor camera database held back from public distribution. A [replay guide](docs/REPLAY.md) and [frame audit](reports/rgbd_audit.json) document what could be checked. All 547 stored depth frames contained only zeros.
+
+This research prerelease includes the November startup permission repair and a later supervisor snapshot in `research/`. Existing `patches/` code and older releases remain intact. See the [release record](docs/releases/v2.2.0-research.md).
+
+[中文报告](README.zh-CN.md)现收录八个采集日的 82 个会话，包含上一版的 9 个会话。四个数据包保留全部 73 份 ROS 2 bag。日志已隐藏设备序列号，含室内画面的数据库单独留存。复查发现 547 张深度图全部为零。新增[按日期查找会话](docs/zh/SESSIONS.md)、[同输入回放](docs/zh/REPLAY.md)和研究代码，保留原运行补丁及既有发布版本。
+
 
 这里按实际 Git 标签、提交和实验记录整理项目演进。发布日期、代码提交日期与实验发生日期分别记录；未发布的开发节点不会补造为历史 Release。
 
 详细材料：[版本演进](docs/VERSION_HISTORY.md) · [问题与修复台账](docs/ISSUES_AND_FIXES.md) · [完整提交清单](reports/version_history_20261118.json)。
 
-## 未发布 — 2026-11-18 在线启动修复
+### 2026-11-18 在线启动修复
 
 - 实际小车因启动脚本为 `0644`，systemd 以 `203/EXEC` 失败。用户批准后恢复执行位为 `0744`，脚本 SHA-256 不变，重启成功。
 - 10 秒静态观察确认驱动、IMU、里程计和 TF 工作；建图关闭、轮速为 0，未进行驾驶或现场建图。

@@ -1,171 +1,105 @@
-<div align="center">
+**English** · [简体中文](README.zh-CN.md)　|　[Session index](docs/SESSIONS.md) · [Data & checksums](docs/DOWNLOAD.md) · [Replay guide](docs/REPLAY.md) · [Version history](docs/HISTORY.md)
 
-# ROSMASTER R2 · LiDAR SLAM Lab
+# ROSMASTER R2 · What a saved SLAM map can tell us
 
-### 阿克曼移动机器人的多算法建图与实验研究
+*Field report · Raspberry Pi 5 · ROS 2 Foxy · RPLIDAR A1 · [v2.2.0-research](https://github.com/HuangChenhao/ROS_LiDAR_SLAM/releases/tag/v2.2.0-research)*
 
-在真实机器人上接入 SLAM、记录实验、定位问题，并让每一项结论都能回到数据。
+On 22 July, our robot saved a map, recorded 420 laser scans and marked a run `complete`. Its entire trajectory had **three points**. The [mapper log](scan_archives/20260722_latest/20260722_003226_slam_toolbox/nodes.log) showed a fatal probability-search error. The recording lasted 57.6 seconds despite the mapper failure.
 
-![ROS 2 Foxy](https://img.shields.io/badge/ROS_2-Foxy-22314E?logo=ros)
-![Raspberry Pi 5](https://img.shields.io/badge/Compute-Raspberry_Pi_5-C51A4A?logo=raspberrypi)
-![RPLIDAR A1](https://img.shields.io/badge/Sensor-RPLIDAR_A1-078A85)
-![Platform](https://img.shields.io/badge/Chassis-Ackermann-44546A)
+That incident changed how we evaluate a run. We now check three things independently. **What did the sensors record? Did the mapper keep updating? Can someone else reconstruct the result?** This report follows those questions through four LiDAR backends, two camera trials and a replay using the same input.
 
-[![Research Release](https://img.shields.io/badge/Release-v2.1.0--research-9254DE)](https://github.com/HuangChenhao/ROS_LiDAR_SLAM/releases/tag/v2.1.0-research)
+![Four occupancy grids and recorded tracks from 24 July, with a five-metre scale in each panel](docs/figures/july24.png)
 
-**[实验与结论](docs/EXPERIMENTS.md) · [研究报告提纲](docs/REPORT_OUTLINE.md) · [机器人操作](docs/ROBOT_SETUP.md) · [复查实验](docs/REPRODUCIBILITY.md)**
+*Four separate runs on 24 July 2026.* Navy marks occupied cells, white marks free space and grey marks unknown space. The orange line connects recorded positions from the green circle to the orange square. Cartographer uses its optimized trajectory. The other three use live estimates, which can disagree with the final grid. Each panel has its own origin and scale. [Rebuild the figure](docs/DOWNLOAD.md#figure) · [Download these runs](https://github.com/HuangChenhao/ROS_LiDAR_SLAM/releases/download/v2.2.0-research/field_20260724.tar.gz)
 
-**[版本更新](CHANGELOG.md) · [版本演进](docs/VERSION_HISTORY.md) · [问题与修复](docs/ISSUES_AND_FIXES.md) · [原始数据下载](docs/DATASET.md)**
+<details>
+<summary>View the ROSMASTER R2 platform</summary>
 
-<img src="https://github.com/user-attachments/assets/3168bf38-5a0a-41bb-ac9f-d82c93a987c3" alt="ROSMASTER R2 项目展示" width="780">
+![ROSMASTER R2](https://github.com/user-attachments/assets/3168bf38-5a0a-41bb-ac9f-d82c93a987c3)
 
-**A real-robot SLAM testbed for system integration, mapping and evidence-based diagnosis.**
+</details>
 
-</div>
+## 1 · What survived the field trials?
 
----
+| Session directories | SQLite bags | Laser scans | Recorded span | Maps with known cells |
+|---:|---:|---:|---:|---:|
+| **82** | **73** | **62,098** | **139.2 min** | **54** |
 
-<table>
-<tr>
-<td align="center" width="25%"><h3>4</h3>激光 SLAM 后端</td>
-<td align="center" width="25%"><h3>9</h3>保留的 ROS2 会话</td>
-<td align="center" width="25%"><h3>33.7 min</h3>非空 bag 累计时段</td>
-<td align="center" width="25%"><h3>14,882</h3>已记录激光帧</td>
-</tr>
-</table>
+We inventoried the robot backup taken on **18 November 2026**. Its sessions run from 15 July to 15 September. The [earlier release](https://github.com/HuangChenhao/ROS_LiDAR_SLAM/releases/tag/v2.1.0-research) covers nine of these same sessions and five separate ROS 1 map exports. The [24 November notebook](docs/REPLAY.md) adds replay results. No later on-robot inventory was available for this edition.
 
-统计来自 2026-07-22、07-23 的本地原始数据核对：8 个 bag 非空，包含行驶、故障及静止验证时段。完整数据口径见[实验盘点](docs/EXPERIMENTS.md)。
+| Mode recorded in metadata | Sessions | Bags with scans | Scans | Maps with known cells | Labelled `complete` |
+|---|---:|---:|---:|---:|---:|
+| GMapping | 35 | 29 | 23,937 | 22 | 13 |
+| Cartographer | 23 | 21 | 18,312 | 14 | 12 |
+| SLAM Toolbox | 10 | 10 | 11,980 | 9 | 9 |
+| RTAB-Map · 2D LiDAR | 7 | 6 | 4,849 | 5 | 5 |
+| RTAB-Map · RGB-D + LiDAR | 2 | 1 | 2,193 | 1 | 1 |
+| Algorithm unrecorded | 5 | 2 | 827 | 3 | 0 |
+| **Total** | **82** | **69** | **62,098** | **54** | **40** |
 
-**研究快照：[v2.1.0-research](https://github.com/HuangChenhao/ROS_LiDAR_SLAM/releases/tag/v2.1.0-research)。** Release 提供三份原始归档、SHA-256 和恢复入口；代码继承 v2.0.0 的运行实现，本次补齐数据与版本/问题档案，未新增实车精度结论。
+Two details explain why these columns differ.
 
-## 研究目标
+- **Recordings.** Seventy bags contain messages. One of those has no laser scans. All 73 SQLite files passed `quick_check`. We summed each recording’s first-to-last message span, including stationary checks, restarts and failures. Only 24 sessions captured wheel feedback. Twelve of those contain nonzero forward speed.
+- **Maps.** We found 57 pairs of grid and configuration files. One pair was empty and two grids contained only unknown cells. Of the 54 remaining grids, 52 contain both free and occupied cells. The supervisor recorded 40 completions and 22 attempts without a map. Another 20 directories lack a status.
 
-让 ROSMASTER R2 在 Raspberry Pi 5 上完成激光建图，并建立一套可以切换算法、保存现场、复查问题的实验流程。
+[Browse all 82 sessions](docs/SESSIONS.md) · [Filter the CSV](reports/field_sessions.csv) · [Inspect the counting rules](reports/field_summary.json)
 
-本项目围绕三个问题展开：**建图系统如何稳定运行？地图异常来自哪里？怎样让算法比较有可靠依据？** 工作涵盖 ROS1 到 ROS2 的迁移、手柄与档位控制、里程计和 IMU 接口、多算法 SLAM、会话记录，以及地图和轨迹的显示。
+## 2 · How the robot builds a map
 
-## 实验结果画廊
-
-<table>
-<tr>
-<td align="center" width="50%">
-<b>Cartographer · 低速行驶会话</b><br><br>
-<img src="scan_archives/20260722_latest/20260722_002239_cartographer/map_preview.png" alt="Cartographer 00:22:39 会话地图" width="350"><br>
-559.1 s · 4,071 帧扫描 · 679 × 626 栅格
-</td>
-<td align="center" width="50%">
-<b>GMapping · 行驶建图</b><br><br>
-<img src="scan_archives/20260722_latest/20260722_004356_gmapping/map_preview.png" alt="GMapping 00:43:56 会话地图" width="350"><br>
-624.4 s · 4,607 帧扫描 · 1120 × 1024 栅格
-</td>
-</tr>
-<tr>
-<td align="center">
-<b>Cartographer · 较高速度会话</b><br><br>
-<img src="scan_archives/20260722_latest/20260722_003828_cartographer/map_preview.png" alt="Cartographer 00:38:28 会话地图" width="350"><br>
-291.6 s · 2,150 帧扫描 · 548 × 692 栅格
-</td>
-<td align="center">
-<b>RTAB-Map 2D · 问题诊断样例</b><br><br>
-<img src="scan_archives/20260722_latest/20260722_003335_rtabmap/map_preview.png" alt="RTAB-Map 00:33:35 会话地图" width="350"><br>
-264.0 s · 1,942 帧扫描 · 存在优化器告警
-</td>
-</tr>
-</table>
-
-地图分辨率约为 0.05 m/格。不同会话的路线、时长和速度不同，这组图展示各次输出与问题现象；算法精度排名需要统一条件的重复实验。
-
-**继续查看：[全部会话地图与轨迹](scan_archives/20260722_latest/scan_contact_sheet.png) · [修复后的静止验证](scan_archives/20260723_validation/scan_contact_sheet.png) · [逐次实验总表](reports/session_summary_20261117.csv)**
-
-## 系统架构
+The R2 has Ackermann steering. The [odometry node](patches/rosmaster_odom.py) estimates motion from chassis feedback. An [extended Kalman filter](patches/ekf_r2.yaml) combines motion and inertial measurements. The mapper uses the laser scans and the robot’s changing pose to place obstacles on a grid.
 
 ```mermaid
 flowchart LR
-    Joy[手柄与档位] --> Supervisor[SLAM 会话监督器]
-    Wheels[轮速与转向] --> EKF[里程计与 EKF]
-    IMU[IMU] --> EKF
-    Lidar[RPLIDAR A1] --> SLAM[四类 SLAM 后端]
-    EKF --> SLAM
-    Supervisor --> SLAM
-    SLAM --> Map[地图与轨迹]
-    Map --> Display[实时屏幕显示]
-    Supervisor --> Record[rosbag · 日志 · 元数据]
-    Map --> Export[会话保存与结果导出]
+    W[Chassis feedback] --> O[Odometry]
+    O --> E[State estimate]
+    I[IMU] --> E
+    E --> S[Selected SLAM backend]
+    L[RPLIDAR A1] --> S
+    C[RGB-D camera] -. fusion mode .-> S
+    S --> M[Grid and poses]
+    M --> D[Live display]
+    M --> A[Session directory]
+    R[Recorder and logs] --> A
+    L --> R
+    E --> R
 ```
 
-| 实现部分 | 项目中的工作 | 对应代码 |
+A [supervisor](research/slam_supervisor.py) coordinates the mapper, recorder and [display](patches/map_kiosk.py). It watches for missing sensor streams, process exits and a map that stops changing while the robot moves. The distinction matters. On 24 July, six sessions ended with `map_update_stalled` even though each bag held 128–133 laser scans.
+
+The [version history](docs/HISTORY.md) traces the move from ROS 1 to ROS 2 and follows 25 engineering issues. The [research code](research/README.md) contains later checks and graph export work. Historical sessions do not all have configuration hashes, so we cannot assign today’s parameters to every archived run.
+
+## 3 · Reading the four maps
+
+| Run on 24 July | What we can verify | What to investigate |
 |---|---|---|
-| 底盘与传感器 | 阿克曼里程计、IMU/EKF、启动检查及设备管理 | [里程计](patches/rosmaster_odom.py) · [EKF](patches/ekf_r2.yaml) · [健康检查](patches/robot_healthcheck.py) |
-| 会话管理 | 按算法和档位建立会话、录制数据、保存地图、监测后端与磁盘状态 | [SLAM 监督器](patches/slam_supervisor.py) |
-| 人机交互 | 遥控、档位、LED 算法提示、地图缩放与轨迹显示 | [手柄补丁](patches/yahboom_joy_R2_patched.py) · [地图显示](patches/map_kiosk.py) |
-| 启动与运行 | Docker、ROS2 节点与 systemd 入口 | [启动脚本](patches/ros2_bringup.sh) · [启动服务](systemd/rosmaster-ros2.service) |
+| **12:10:38 · Cartographer** | 1,510 scans, 338 live samples and 786 optimized poses. The optimized path wraps around a central obstacle. | Use this bag for replay. It contains scans, odometry and both transform topics. |
+| **12:18:21 · SLAM Toolbox** | 1,550 scans over 204.4 s and 340 positions. The July 22 fatal message did not recur here. | Repeat the original failing input to separate a parameter change from a different route. |
+| **12:22:25 · RTAB-Map** | The live path crosses unknown cells. The database has 238 spatial proximity records for 119 distinct node pairs. The log contains 322 covariance warnings. | Compare graph poses with the final map. A node pair alone cannot establish a physical loop closure. |
+| **12:33:10 · GMapping** | 2,289 scans and 558 positions. Metadata records four pose jumps. | Check the recording first. This bag and the preceding RTAB-Map example both lack `/odom` messages. |
 
-## 四种算法的验证状态
+The robot took different routes. Grid width, apparent smoothness and the gap between the first and last estimates cannot tell us which method located the vehicle most accurately. We would need repeatable routes and independently measured positions.
 
-| 算法 | 保留的实验 | 当前证据支持的结论 |
-|---|---|---|
-| **GMapping** | 1 次 ROS2 行驶会话；早期 ROS1 地图导出 | 已生成地图；ROS2 轨迹为空、结束元数据不完整 |
-| **Cartographer** | 2 次行驶 + 1 次静止验证 | 已保存地图、约束修正记录与优化轨迹输出 |
-| **SLAM Toolbox** | 1 次故障 + 1 次静止验证 | 定位到后端致命异常；后续静止验证未复现同类异常 |
-| **RTAB-Map 2D** | 1 次启动中止、1 次行驶 + 1 次静止验证 | 已保存地图和数据库；定位到优化器告警，动态闭环仍需验证 |
+## 4 · What changed when we held the input fixed?
 
-三次修复验证均为静止测试；`gear2` 是档位标签，不能据此称为二档行驶精度测试。RGB-D + LiDAR 已有[研究配置](research/rtabmap_rgbd_r2.yaml)，本次数据中没有对应融合会话。
+The November study replayed the **first 35 seconds** of the Cartographer recording through all four backends. Each input contained **261 scans and 350 odometry messages**. All four produced maps. On the full 202.2-second input, switching RTAB-Map from g2o to TORO reduced the logged covariance warnings from 353 to zero. At the same time, known cells fell from 47,005 to 14,672 and distinct spatial proximity pairs fell from 74 to two.
 
-## 从实验中定位的问题
+The [notebook table](reports/replay_notes_20261124.csv) records the figures for each configuration. We kept g2o for further tests. The optimizers handle covariance differently, so silence in one log cannot establish a fix. The [replay guide](docs/REPLAY.md) separates the recorded results from the input counts we can recalculate and shows how to run a new comparison.
 
-| 观察到的现象 | 核对到的证据 | 项目中的处理与验证 |
-|---|---|---|
-| 有地图文件，却没有正常完成建图 | SLAM Toolbox 的 `complete` 标签与 probability-search 致命日志矛盾 | 联合检查后端、轨迹与地图；后续静止会话保存 561 帧扫描且未复现该异常 |
-| 日志出现“闭环”，却无法证明成功闭环 | 旧计数匹配到了“词袋闭环检测被禁用”的提示 | 回查日志原文与数据库约束，不把关键词数量当作成功次数 |
-| 地图修正了，显示的红线仍然错位 | 旧轨迹来自在线采样，未随图优化重写 | 导出与显示接入优化轨迹；Cartographer 静止验证保留 147 个优化轨迹点 |
-| 数据库有数据，标准回放信息却不完整 | GMapping bag YAML 为空，轨迹为空，会话元数据含 NUL | 保留异常现场，通过 SQLite 只读核对；恢复回放时在副本上重建元数据 |
+## 5 · A depth camera that saved only zeros
 
-这部分是项目研究的核心：把“地图看起来异常”转化为可查证的问题，再分别验证系统、显示与后端行为。[查看完整证据与结论边界 →](docs/EXPERIMENTS.md)
+The first September attempt stopped on a sensor-health check. The second saved a 246 × 195 map and 2,193 laser scans. All 2,937 forward-speed samples were zero. The RTAB-Map database contained 547 color images and 547 depth images. **Every pixel in every decoded depth frame was zero.** The database contained no graph links.
 
-## 研究进展
+That observation narrows the next test. Inspect raw depth values first, then compare the synchronized messages with what the database stores. The bag has camera calibration messages but no image stream. We cannot tell at which stage depth was lost or attribute the map to successful fusion. The [diagnostic report](reports/rgbd_audit.json) contains aggregate measurements. The indoor camera database is excluded from the public downloads.
 
-| 阶段 | 完成的工作 | 记录 |
-|---|---|---|
-| 早期 ROS1 建图 | 跑通建图、定时保存、二维占据地图导出 | [历史产物盘点](docs/EXPERIMENTS.md#4-早期-ros1-工作) |
-| 2026-07-15 | 手柄、LED、档位联动和实时地图显示 | [研发日志](logs/2026-07-15b_档位联动建图与屏幕实时显示.md) |
-| 2026-07-17 | Cartographer 接入、地图渲染与离线重建排查 | [研发日志](logs/2026-07-17_cartographer与问题排查.md) |
-| 2026-07-22 | 四类激光 SLAM 的运行与问题记录 | [实验总表](reports/session_summary_20261117.csv) |
-| 2026-07-23 | 三种后端的修复后静止验证 | [验证记录](docs/EXPERIMENTS.md#3-2026-07-23修复后的静止验证) |
-| 2026-11 | 汇总本地证据、区分验证层次、准备受控实验 | [研究报告提纲](docs/REPORT_OUTLINE.md) |
+## 6 · Reproduce the inventory
 
-## 如何查看与复查
-
-**看项目：**从本页的地图、架构和问题案例开始；[报告提纲](docs/REPORT_OUTLINE.md)提供完整章节及 10 页汇报顺序。
-
-**看代码：**运行补丁集中在 [`patches/`](patches/)，机器人操作见[部署与操作说明](docs/ROBOT_SETUP.md)；[`research/`](research/)保存后续研究辅助工具，与运行入口分开说明。
-
-**查数据：**仓库收录轻量日志、轨迹、预览与审计结果。全部 9 个 ROS2 bag、地图和数据库通过 [Release 原始归档](docs/DATASET.md)下载，并可按[发布清单](reports/raw_release_manifest_20261118.json)校验和恢复。
+From a clone of this repository, use Python 3.10 or later. These steps run offline after download and need no robot or ROS installation.
 
 ```bash
-python tools/download_raw_data.py --extract
-python -m pip install -r requirements-analysis.txt
-python -B tools/audit_experiments.py --audit-date 2026-11-18
-python -B research/optimization/test_finalization.py
-python -B -m unittest discover -s tools/tests
+python tools/download_raw_data.py --dataset field --extract
+python tools/audit_field_sessions.py --root field_sessions --out audit_output/field
 ```
 
-本次完整本地审计中，9 个 bag 数据库的结构检查通过；结束流程研究模块的 4 项单元测试通过。命令的依赖、输出位置与数据缺失行为见[复查说明](docs/REPRODUCIBILITY.md)。
+Compare the generated files with [field_summary.json](reports/field_summary.json) and [field_sessions.csv](reports/field_sessions.csv). For the next experiment, retain the exact configuration, measure reference positions along a repeatable route and record each sensor stream before testing loop closure.
 
-详细更新不只列功能：每个阶段还记录触发问题、改动提交、验证会话与剩余限制，参见[版本演进](docs/VERSION_HISTORY.md)和 [25 项问题台账](docs/ISSUES_AND_FIXES.md)。新增的[在线启动修复](docs/STARTUP_REPAIR_20261118.md)记录了实际小车的权限故障、处理和静态传感器验证。
-
-## 下一阶段
-
-- [ ] 在同一份 rosbag 上完成四算法的配对回放，记录运行和资源指标。
-- [ ] 固定路线、速度和起终点，完成重复实车闭环实验。
-- [ ] 引入参考轨迹或测量地标，评估定位与地图几何误差。
-- [ ] 采集同步 RGB-D + LiDAR 数据，验证融合方案的收益。
-
----
-
-<div align="center">
-
-**ROSMASTER R2 · Raspberry Pi 5 · RPLIDAR A1 · ROS2 Foxy**
-
-证据盘点：2026-11-17 · 展示页整理：2026-11-18
-
-</div>
+**Continue reading**　[Download one date](docs/DOWNLOAD.md) · [Replay a bag](docs/REPLAY.md) · [Trace a fault across versions](docs/HISTORY.md) · [中文报告](README.zh-CN.md)

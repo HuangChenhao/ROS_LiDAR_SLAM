@@ -1,5 +1,7 @@
 # 实验复查与版本说明
 
+> 本页保留 v2.1 阶段的历史说明。文中的 9 个会话均已收录在后续 82 个会话的报告中。 [English report](../README.md) · [中文报告](../README.zh-CN.md) · [实车会话索引](zh/SESSIONS.md) · [下载与校验](zh/DOWNLOAD.md) · [版本与问题](zh/HISTORY.md)
+
 ## 1. 展示版本的来源
 
 本次整理基于线上 `main` 提交 `8feb75bb25c3ba6817624edecf062e0ed0d48155`，将项目首页改为成果展示，并补充本地采集材料的轻量证据与审计。线上已有的 `patches/`、`systemd/`、操作文档和研发日志保留原内容。

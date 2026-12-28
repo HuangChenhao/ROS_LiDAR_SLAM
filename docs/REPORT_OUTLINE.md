@@ -1,5 +1,7 @@
 # 项目研究报告与汇报提纲
 
+> 本页是早期九会话样本的汇报提纲。完整报告已扩展到 82 个会话，并加入 11 月回放和深度图复查。 [English report](../README.md) · [中文报告](../README.zh-CN.md) · [实车会话索引](zh/SESSIONS.md) · [下载与校验](zh/DOWNLOAD.md) · [版本与问题](zh/HISTORY.md)
+
 ## 1. 建议题目与主线
 
 建议题目：**《基于 ROSMASTER R2 的多算法 SLAM 系统实现、故障诊断与实验评估》**。

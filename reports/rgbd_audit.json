@@ -1,0 +1,36 @@
+{
+  "session": "20260915_220126_rtabmap_rgbd_gear1",
+  "sqlite_quick_check": "ok",
+  "node_rows": 547,
+  "link_rows": 0,
+  "data_rows": 547,
+  "rows_with_image_and_depth": 547,
+  "rows_with_calibration": 547,
+  "rows_with_scan": 547,
+  "image": {
+    "decoded_frames": 547,
+    "encoded_bytes": 14846932,
+    "distinct_encoded_payloads": 547,
+    "formats": {
+      "JPEG RGB 320x240": 547
+    }
+  },
+  "depth": {
+    "decoded_frames": 547,
+    "encoded_bytes": 338593,
+    "distinct_encoded_payloads": 1,
+    "formats": {
+      "PNG uint16 320x240": 547
+    },
+    "all_zero_frames": 547,
+    "min_raw_sample": 0,
+    "max_raw_sample": 0
+  },
+  "rgbd_sync_warnings": {
+    "population": "Only logged high RGB/depth time differences, not all pairs",
+    "count": 1949,
+    "min_ms": 10.001,
+    "median_ms": 13.326,
+    "max_ms": 18.297
+  }
+}

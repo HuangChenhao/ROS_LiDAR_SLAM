@@ -12,6 +12,21 @@ import urllib.request
 
 
 MANIFEST_NAME = 'raw_release_manifest_20261118.json'
+FIELD_MANIFEST = 'field_manifest.json'
+
+
+def select_archives(dataset: str, manifest_path: Path | None = None) -> list[dict]:
+    # Preserve the original 'all' default for the three historical v2.1 packages.
+    field = dataset == 'field' or dataset.startswith('field_') or dataset.startswith('rgbd_')
+    path = manifest_path or Path(__file__).resolve().parents[1] / 'reports' / (
+        FIELD_MANIFEST if field else MANIFEST_NAME)
+    archives = json.loads(path.read_text('utf-8'))['archives']
+    selected = [a for a in archives if dataset == 'all' or dataset == a['dataset']
+                or (dataset == 'field' and a['dataset'].startswith('field_'))]
+    if not selected:
+        choices = ', '.join(a['dataset'] for a in archives)
+        raise ValueError(f'No dataset {dataset!r} in {path.name}. Available: {choices}')
+    return selected
 
 
 def sha256(path: Path) -> str:
@@ -68,7 +83,7 @@ def extract_archive(path: Path, destination: Path, expected_members: list[dict])
         skipped = 0
         for member in members:
             name = PurePosixPath(member.name)
-            if name.is_absolute() or '..' in name.parts or '\\' in member.name:
+            if name.is_absolute() or ':' in member.name or '..' in name.parts or '\\' in member.name:
                 raise ValueError('Unsafe archive member: ' + member.name)
             target = (destination / member.name).resolve()
             if not target.is_relative_to(destination):
@@ -103,16 +118,12 @@ def main() -> None:
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument('--manifest', type=Path)
     parser.add_argument('--dataset', default='all',
-                        choices=['all', 'ros1_export', 'ros2_20260722', 'validation_20260723'])
+                        help="field for the 82-session archive, one dataset ID, or all (legacy v2.1 default)")
     parser.add_argument('--extract', action='store_true', help='Restore missing original files after verification')
     parser.add_argument('--verify-only', action='store_true', help='Verify local archives without downloading')
     args = parser.parse_args()
     root = args.root.resolve()
-    manifest_path = args.manifest or Path(__file__).resolve().parents[1] / 'reports' / MANIFEST_NAME
-    manifest = json.loads(manifest_path.read_text('utf-8'))
-    for record in manifest['archives']:
-        if args.dataset != 'all' and args.dataset != record['dataset']:
-            continue
+    for record in select_archives(args.dataset, args.manifest):
         archive = download_archive(root, record, args.verify_only)
         if args.extract:
             destination = (root / record['extract_to']).resolve()

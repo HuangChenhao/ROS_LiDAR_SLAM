@@ -43,3 +43,7 @@ audit_output/
 .venv/
 *.download
 rosmaster_export_current_full/
+
+# Extracted v2.2 field data and downloads
+/field_sessions/
+/field_archives/
